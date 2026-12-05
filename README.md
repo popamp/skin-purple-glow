@@ -16,29 +16,48 @@ the window whether it is focused or not; only the name dims. The look it
 started from lives on as
 [Neon](https://github.com/popamp/skin-neon).
 
-It draws every classic sheet in SVG, has a bar view of the main window
-(the main menu's Toolbar mode), a media library window with its own
-title, volume and balance sliders in the shaded equalizer, and five
-colour sets for the glow (Purple, Cyan, Lime, Amber and Crimson) in the
-main menu's Colours.
+It has a bar view of the main window (the main menu's Toolbar mode), a
+media library window, a frame for plug-in windows, volume and balance
+sliders in the shaded equalizer, and five colour sets for the glow
+(Purple, Cyan, Lime, Amber and Crimson) in the main menu's Colours.
 
-The SVG files and `skin.toml` are written by `tools/gen.py`
+## Its files
+
+- `skin.toml`: the windows, their elements and the colour sets.
+- `title/`: the title bar every window shares (`bar.svg`), its buttons,
+  each window's name (`names.svg`) and the letters plug-in windows' names
+  are written in; the windows differ only in their name.
+- `controls/`: the controls, one file each, with all their states:
+  `transport.svg` (Previous, Play, Pause, Stop, Next, Open),
+  `toggles.svg` (Shuffle, Repeat, EQ, PL), `volume.svg`, `balance.svg`,
+  `position.svg`, `eq-slider.svg` and `eq-buttons.svg` (ON, AUTO,
+  PRESETS). Every window and view takes its controls from here, so each is
+  drawn once; Shuffle, Repeat, the volume and the balance at the height
+  the bar view needs.
+- `main.svg`, `equalizer.svg`, `playlist.svg`: the rest of those windows,
+  the shaded strips among it, each piece once, under a comment naming
+  what shows it.
+- `bar/`, `ml/`: the bar view's and the media library's own pictures.
+- `fonts/`: the lettering of the small texts and the play time.
+
+Everything but `fonts/` is written by `tools/gen.py`
 (`python3 -I -B tools/gen.py`). Every window is put together from the
 same parts in `tools/parts.py`; the colours by role are in `tools/kit.py`.
-The pictures lie by window: `main/`, `eq/` (equalizer), `pl/` (playlist),
-`bar/` and `ml/` (media library); which sheet goes where is in
-`tools/kit.py`. `fonts/text.svg` and `fonts/numbers.svg`, the lettering,
-are drawn by hand and the script reads its letters from `fonts/text.svg`. The generator started as a copy
-of [Popamp Default](https://github.com/popamp/popamp-skin-default)'s.
+The art is drawn on sheets in the classic Winamp layout, which stay out
+of the skin: `tools/classic14.py` lays the windows out from areas of them
+and `tools/cut.py` cuts those areas into the files above.
+`fonts/text.svg` and `fonts/numbers.svg` are drawn by hand and the
+script reads its letters from `fonts/text.svg`. The generator started as
+a copy of [Popamp Default](https://github.com/popamp/popamp-skin-default)'s.
 
 ![Purple Glow: main window, equalizer and playlist in every colour set side by side at double size, and the bar below](preview.png)
 
 A vector skin for [Popamp](https://github.com/popamp/popamp), skin format
-version 1. Needs Popamp 1.2.0 or newer.
+version 1, for Popamp 1.4.0 or newer.
 
 ## Install
 
-With Popamp 1.0.0 or newer from [apt.popamp.app](https://apt.popamp.app):
+With Popamp 1.4.0 or newer from [apt.popamp.app](https://apt.popamp.app):
 
 ```sh
 sudo apt install popamp-skin-purple-glow

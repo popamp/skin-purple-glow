@@ -1,0 +1,266 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="280" height="164" viewBox="0 0 280 164">
+<defs>
+<linearGradient id="eqmain-g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#24032c" class="glow-deep-stop" /><stop offset="1" stop-color="#06010a" /></linearGradient>
+
+<filter id="eqmain-glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="1" /></filter>
+
+<clipPath id="equalizer-c0"><rect x="0" y="0" width="275" height="102" /></clipPath>
+<clipPath id="equalizer-c1"><rect x="0" y="104" width="113" height="19" /></clipPath>
+<clipPath id="equalizer-c2"><rect x="115" y="104" width="1" height="19" /></clipPath>
+<clipPath id="equalizer-c3"><rect x="0" y="125" width="249" height="14" /></clipPath>
+<clipPath id="equalizer-c4"><rect x="0" y="141" width="249" height="14" /></clipPath>
+<clipPath id="equalizer-c5"><rect x="251" y="141" width="3" height="14" /></clipPath>
+<clipPath id="equalizer-c6"><rect x="256" y="141" width="3" height="14" /></clipPath>
+<linearGradient id="eq_ex-g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#24032c" class="glow-deep-stop" /><stop offset="1" stop-color="#06010a" /></linearGradient>
+
+<clipPath id="equalizer-c7"><rect x="261" y="141" width="2" height="14" /></clipPath>
+<clipPath id="equalizer-c8"><rect x="265" y="141" width="2" height="14" /></clipPath>
+<linearGradient id="eq_ex-g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5c0a68" class="glow-dim-stop" /><stop offset="1" stop-color="#24032c" class="glow-deep-stop" /></linearGradient>
+
+<clipPath id="equalizer-c9"><rect x="269" y="141" width="3" height="7" /></clipPath>
+<clipPath id="equalizer-c10"><rect x="274" y="141" width="3" height="7" /></clipPath>
+<clipPath id="equalizer-c11"><rect x="0" y="157" width="3" height="7" /></clipPath>
+<clipPath id="equalizer-c12"><rect x="5" y="157" width="3" height="7" /></clipPath>
+<clipPath id="equalizer-c13"><rect x="10" y="157" width="3" height="7" /></clipPath>
+<clipPath id="equalizer-c14"><rect x="15" y="157" width="3" height="7" /></clipPath>
+<clipPath id="equalizer-c15"><rect x="20" y="157" width="113" height="1" /></clipPath>
+</defs>
+<!-- equalizer normal image normal -->
+<g clip-path="url(#equalizer-c0)"><g transform="translate(0 -14)"><rect x="0" y="0" width="275" height="315" fill="#000000" />
+<rect x="0" y="0" width="275" height="116" fill="#06010a" />
+<path d="M0 0h275v116h-275zM1 1v114h273v-114z" fill="#ff2cff" class="glow" />
+<path d="M2 2h271v112h-271zM3 3v110h269v-110z" fill="#24032c" class="glow-deep" />
+<rect x="0" y="0" width="275" height="14" fill="#0e0a13" />
+<rect x="0" y="0" width="1" height="14" fill="#ff2cff" class="glow" />
+<rect x="274" y="0" width="1" height="14" fill="#ff2cff" class="glow" />
+<rect x="85" y="16" width="115" height="21" fill="#000000" />
+<path d="M85 16h115v21h-115zM86 17v19h113v-19z" fill="#5c0a68" class="glow-dim" />
+<path d="M21 104H24V105H25V106H24V107H22V109H21zM22 105V106H24V105zM26 104H29V105H30V106H29V108H30V109H29V108H28V107H27V109H26zM27 105V106H29V105zM31 104H35V105H32V106H34V107H32V108H35V109H31z" fill="#2a8cff" class="ink" />
+<path d="M80 105H81V106H83V107H84V108H83V109H81V108H83V107H81V108H80zM81 104H83V105H81zM85 105H86V106H87V107H86V108H88V109H86V108H85zM86 104H88V105H89V108H88V106H87V105H86z" fill="#2a8cff" class="ink" />
+<path d="M96 105H97V104H98V108H99V109H96V108H97V106H96zM101 104H105V106H104V107H103V109H102V107H103V106H104V105H101zM106 105H107V106H108V107H107V108H109V109H107V108H106zM107 104H109V105H110V108H109V106H108V105H107z" fill="#2a8cff" class="ink" />
+<path d="M114 104H117V105H118V106H117V107H118V108H117V109H114V108H117V107H115V106H117V105H114zM119 105H120V104H121V108H122V109H119V108H120V106H119zM124 105H125V106H126V107H125V108H127V109H125V108H124zM125 104H127V105H128V108H127V106H126V105H125z" fill="#2a8cff" class="ink" />
+<path d="M132 105H133V106H135V107H136V108H135V109H133V108H135V107H133V108H132zM133 104H135V105H133zM137 105H138V106H139V107H138V108H140V109H138V108H137zM138 104H140V105H141V108H140V106H139V105H138zM142 105H143V106H144V107H143V108H145V109H143V108H142zM143 104H145V105H146V108H145V106H144V105H143z" fill="#2a8cff" class="ink" />
+<path d="M152 105H153V104H154V108H155V109H152V108H153V106H152zM157 104H158V106H159V107H160V108H161V109H160V108H159V107H158V109H157zM159 105H160V106H159zM160 104H161V105H160z" fill="#2a8cff" class="ink" />
+<path d="M170 104H173V105H174V106H173V107H174V108H173V109H170V108H173V107H171V106H173V105H170zM175 104H176V106H177V107H178V108H179V109H178V108H177V107H176V109H175zM177 105H178V106H177zM178 104H179V105H178z" fill="#2a8cff" class="ink" />
+<path d="M188 105H189V106H191V107H192V108H191V109H189V108H191V107H189V108H188zM189 104H191V105H189zM193 104H194V106H195V107H196V108H197V109H196V108H195V107H194V109H193zM195 105H196V106H195zM196 104H197V105H196z" fill="#2a8cff" class="ink" />
+<path d="M204 105H205V104H206V108H207V109H204V108H205V106H204zM209 104H212V105H213V106H212V107H210V108H213V109H209V107H210V106H212V105H209zM214 104H215V106H216V107H217V108H218V109H217V108H216V107H215V109H214zM216 105H217V106H216zM217 104H218V105H217z" fill="#2a8cff" class="ink" />
+<path d="M222 105H223V104H224V108H225V109H222V108H223V106H222zM227 104H228V106H230V104H231V109H230V107H227zM232 104H233V106H234V107H235V108H236V109H235V108H234V107H233V109H232zM234 105H235V106H234zM235 104H236V105H235z" fill="#2a8cff" class="ink" />
+<path d="M240 105H241V104H242V108H243V109H240V108H241V106H240zM245 105H246V106H248V107H249V108H248V109H246V108H248V107H246V108H245zM246 104H248V105H246zM250 104H251V106H252V107H253V108H254V109H253V108H252V107H251V109H250zM252 105H253V106H252zM253 104H254V105H253z" fill="#2a8cff" class="ink" />
+<path d="M43 41H44V40H45V41H46V42H45V43H44V42H43zM48 40H49V39H50V43H51V44H48V43H49V41H48zM53 39H56V40H57V41H56V42H54V43H57V44H53V42H54V41H56V40H53z" fill="#2a8cff" class="ink" />
+<path d="M53 67H54V68H55V69H54V70H56V71H54V70H53zM54 66H56V67H57V70H56V68H55V67H54z" fill="#2a8cff" class="ink" />
+<path d="M43 96H46V97H43zM48 95H49V94H50V98H51V99H48V98H49V96H48zM53 94H56V95H57V96H56V97H54V98H57V99H53V97H54V96H56V95H53z" fill="#2a8cff" class="ink" />
+<rect x="0.5" y="116.5" width="8" height="8" rx="1.5" fill="url(#eqmain-g0)" stroke="#ff2cff" class="glow-stroke" />
+<rect x="11.5" y="120.5" width="23" height="9" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="0.85" filter="url(#eqmain-glow)" class="glow-stroke" />
+<rect x="129.5" y="120.5" width="23" height="9" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="1" filter="url(#eqmain-glow)" class="glow-stroke" />
+<rect x="70.5" y="120.5" width="23" height="9" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="0.85" filter="url(#eqmain-glow)" class="glow-stroke" />
+<rect x="188.5" y="120.5" width="23" height="9" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="1" filter="url(#eqmain-glow)" class="glow-stroke" />
+<rect x="37.5" y="120.5" width="29" height="9" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="0.85" filter="url(#eqmain-glow)" class="glow-stroke" />
+<rect x="155.5" y="120.5" width="29" height="9" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="1" filter="url(#eqmain-glow)" class="glow-stroke" />
+<rect x="96.5" y="120.5" width="29" height="9" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="0.85" filter="url(#eqmain-glow)" class="glow-stroke" />
+<rect x="214.5" y="120.5" width="29" height="9" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="1" filter="url(#eqmain-glow)" class="glow-stroke" />
+</g></g>
+<!-- equalizer normal eq-graph ground -->
+<g clip-path="url(#equalizer-c1)"><g transform="translate(0 -190)"><rect x="0" y="0" width="275" height="315" fill="#000000" />
+<rect x="13" y="229" width="14" height="64" fill="#06010a" />
+<rect x="28" y="229" width="14" height="64" fill="#06010a" />
+<rect x="43" y="229" width="14" height="64" fill="#06010a" />
+<rect x="58" y="229" width="14" height="64" fill="#06010a" />
+<rect x="73" y="229" width="14" height="64" fill="#06010a" />
+<rect x="88" y="229" width="14" height="64" fill="#06010a" />
+<rect x="103" y="229" width="14" height="64" fill="#06010a" />
+<rect x="0" y="294" width="113" height="19" fill="#000000" />
+<path d="M24 297H89L111 312H2Z" fill="#14427e" class="ink-dim" />
+<path d="M24.00 297L2.00 312M28.06 297L8.81 312M32.12 297L15.62 312M36.19 297L22.44 312M40.25 297L29.25 312M44.31 297L36.06 312M48.38 297L42.88 312M52.44 297L49.69 312M56.50 297L56.50 312M60.56 297L63.31 312M64.62 297L70.12 312M68.69 297L76.94 312M72.75 297L83.75 312M76.81 297L90.56 312M80.88 297L97.38 312M84.94 297L104.19 312M89.00 297L111.00 312M24.00 297.00H89.00M22.75 297.85H90.25M20.21 299.59H92.79M16.74 301.95H96.26M12.50 304.84H100.50M7.57 308.20H105.43M2.00 312.00H111.00" fill="none" stroke="#2a8cff" stroke-width="0.6" class="ink-stroke" />
+<rect x="0" y="314" width="113" height="1" fill="#b01cc0" class="glow-mid" />
+</g></g>
+<!-- equalizer normal eq-graph line -->
+<g clip-path="url(#equalizer-c2)"><g transform="translate(0 -190)"><rect x="0" y="0" width="275" height="315" fill="#000000" />
+<rect x="103" y="229" width="14" height="64" fill="#06010a" />
+<rect x="115" y="294" width="1" height="1" fill="#ffb0ff" class="glow-light" />
+<rect x="115" y="295" width="1" height="1" fill="#ffb0ff" class="glow-light" />
+<rect x="115" y="296" width="1" height="1" fill="#ffb0ff" class="glow-light" />
+<rect x="115" y="297" width="1" height="1" fill="#ffb0ff" class="glow-light" />
+<rect x="115" y="298" width="1" height="1" fill="#ffb0ff" class="glow-light" />
+<rect x="115" y="299" width="1" height="1" fill="#ffb0ff" class="glow-light" />
+<rect x="115" y="300" width="1" height="1" fill="#ff2cff" class="glow" />
+<rect x="115" y="301" width="1" height="1" fill="#ff2cff" class="glow" />
+<rect x="115" y="302" width="1" height="1" fill="#ff2cff" class="glow" />
+<rect x="115" y="303" width="1" height="1" fill="#ff2cff" class="glow" />
+<rect x="115" y="304" width="1" height="1" fill="#ff2cff" class="glow" />
+<rect x="115" y="305" width="1" height="1" fill="#ff2cff" class="glow" />
+<rect x="115" y="306" width="1" height="1" fill="#b01cc0" class="glow-mid" />
+<rect x="115" y="307" width="1" height="1" fill="#b01cc0" class="glow-mid" />
+<rect x="115" y="308" width="1" height="1" fill="#b01cc0" class="glow-mid" />
+<rect x="115" y="309" width="1" height="1" fill="#b01cc0" class="glow-mid" />
+<rect x="115" y="310" width="1" height="1" fill="#b01cc0" class="glow-mid" />
+<rect x="115" y="311" width="1" height="1" fill="#b01cc0" class="glow-mid" />
+<rect x="115" y="312" width="1" height="1" fill="#b01cc0" class="glow-mid" />
+</g></g>
+<!-- shade_bars.eq left_buttons; shade_bars.eq fill; shade_bars.eq right_buttons; shade_bars.eq image normal -->
+<g clip-path="url(#equalizer-c3)"><g transform="translate(-3 125)"><rect x="0" y="0" width="275" height="82" fill="#000000" />
+<rect x="0" y="0" width="275" height="14" fill="#0e0a13" />
+<rect x="0" y="0" width="275" height="1" fill="#ff2cff" class="glow" />
+<rect x="0" y="13" width="275" height="1" fill="#ff2cff" class="glow" />
+<path d="M8 4H12V5H9V6H11V7H9V8H12V9H8zM13 5H14V8H15V7H16V5H17V9H14V8H13zM14 4H16V5H14zM18 4H19V8H21V9H19V8H18zM21 4H22V8H21zM23 5H24V6H26V5H27V9H26V7H24V9H23zM24 4H26V5H24zM28 4H29V8H32V9H28zM33 4H36V5H35V8H36V9H33V8H34V5H33zM38 4H42V6H41V7H39V8H42V9H38V7H39V6H41V5H38zM43 4H47V5H44V6H46V7H44V8H47V9H43zM48 4H51V5H52V6H51V8H52V9H51V8H50V7H49V9H48zM49 5V6H51V5z" fill="#2a8cff" class="ink" />
+<rect x="61" y="6" width="97" height="3" fill="#303030" />
+<rect x="61" y="7" width="97" height="1" fill="#5e5e5e" />
+<rect x="164" y="6" width="42" height="3" fill="#303030" />
+<rect x="164" y="7" width="42" height="1" fill="#5e5e5e" />
+<rect x="0" y="15" width="275" height="14" fill="#0e0a13" />
+<rect x="0" y="15" width="275" height="1" fill="#ff2cff" class="glow" />
+</g></g>
+<!-- shade_bars.eq left_buttons; shade_bars.eq fill; shade_bars.eq right_buttons; shade_bars.eq image inactive -->
+<g clip-path="url(#equalizer-c4)"><g transform="translate(-3 126)"><rect x="0" y="0" width="275" height="82" fill="#000000" />
+<rect x="0" y="0" width="275" height="14" fill="#0e0a13" />
+<rect x="0" y="13" width="275" height="1" fill="#ff2cff" class="glow" />
+<rect x="0" y="15" width="275" height="14" fill="#0e0a13" />
+<rect x="0" y="15" width="275" height="1" fill="#ff2cff" class="glow" />
+<rect x="0" y="28" width="275" height="1" fill="#ff2cff" class="glow" />
+<path d="M8 19H12V20H9V21H11V22H9V23H12V24H8zM13 20H14V23H15V22H16V20H17V24H14V23H13zM14 19H16V20H14zM18 19H19V23H21V24H19V23H18zM21 19H22V23H21zM23 20H24V21H26V20H27V24H26V22H24V24H23zM24 19H26V20H24zM28 19H29V23H32V24H28zM33 19H36V20H35V23H36V24H33V23H34V20H33zM38 19H42V21H41V22H39V23H42V24H38V22H39V21H41V20H38zM43 19H47V20H44V21H46V22H44V23H47V24H43zM48 19H51V20H52V21H51V23H52V24H51V23H50V22H49V24H48zM49 20V21H51V20z" fill="#14427e" class="ink-dim" />
+<rect x="61" y="21" width="97" height="3" fill="#303030" />
+<rect x="61" y="22" width="97" height="1" fill="#5e5e5e" />
+<rect x="164" y="21" width="42" height="3" fill="#303030" />
+<rect x="164" y="22" width="42" height="1" fill="#5e5e5e" />
+<rect x="1" y="30" width="3" height="1" fill="#b01cc0" class="glow-mid" />
+<rect x="4" y="30" width="3" height="1" fill="#ff2cff" class="glow" />
+<rect x="7" y="30" width="3" height="1" fill="#ffb0ff" class="glow-light" />
+<rect x="11" y="30" width="3" height="1" fill="#ffb0ff" class="glow-light" />
+<rect x="14" y="30" width="3" height="1" fill="#ffb0ff" class="glow-light" />
+<rect x="17" y="30" width="3" height="1" fill="#ffb0ff" class="glow-light" />
+</g></g>
+<!-- shade_bars.eq left -->
+<g clip-path="url(#equalizer-c5)"><g transform="translate(251 141)"><rect x="0" y="0" width="275" height="82" fill="#000000" />
+<rect x="0" y="0" width="275" height="14" fill="#0e0a13" />
+<rect x="0" y="0" width="275" height="1" fill="#ff2cff" class="glow" />
+<rect x="0" y="13" width="275" height="1" fill="#ff2cff" class="glow" />
+<rect x="0" y="0" width="1" height="14" fill="#ff2cff" class="glow" />
+<rect x="0" y="15" width="275" height="14" fill="#0e0a13" />
+<rect x="0" y="15" width="275" height="1" fill="#ff2cff" class="glow" />
+<rect x="0" y="15" width="1" height="14" fill="#ff2cff" class="glow" />
+</g></g>
+<!-- shade_bars.eq left -->
+<g clip-path="url(#equalizer-c6)"><g transform="translate(256 126)"><rect x="0" y="0" width="275" height="82" fill="#000000" />
+<rect x="0" y="0" width="275" height="14" fill="#0e0a13" />
+<rect x="0" y="13" width="275" height="1" fill="#ff2cff" class="glow" />
+<rect x="0" y="0" width="1" height="14" fill="#ff2cff" class="glow" />
+<rect x="0" y="15" width="275" height="14" fill="#0e0a13" />
+<rect x="0" y="15" width="275" height="1" fill="#ff2cff" class="glow" />
+<rect x="0" y="28" width="275" height="1" fill="#ff2cff" class="glow" />
+<rect x="0" y="15" width="1" height="14" fill="#ff2cff" class="glow" />
+<rect x="1" y="30" width="3" height="1" fill="#b01cc0" class="glow-mid" />
+<rect x="4" y="30" width="3" height="1" fill="#ff2cff" class="glow" />
+</g></g>
+<!-- shade_bars.eq right -->
+<g clip-path="url(#equalizer-c7)"><g transform="translate(-12 141)"><rect x="0" y="0" width="275" height="82" fill="#000000" />
+<rect x="0" y="0" width="275" height="14" fill="#0e0a13" />
+<rect x="0" y="0" width="275" height="1" fill="#ff2cff" class="glow" />
+<rect x="0" y="13" width="275" height="1" fill="#ff2cff" class="glow" />
+<rect x="274" y="0" width="1" height="14" fill="#ff2cff" class="glow" />
+<rect x="264.5" y="3.5" width="8" height="8" rx="1.5" fill="url(#eq_ex-g0)" stroke="#ff2cff" class="glow-stroke" />
+<rect x="0" y="15" width="275" height="14" fill="#0e0a13" />
+<rect x="0" y="15" width="275" height="1" fill="#ff2cff" class="glow" />
+<rect x="274" y="15" width="1" height="14" fill="#ff2cff" class="glow" />
+</g></g>
+<!-- shade_bars.eq right -->
+<g clip-path="url(#equalizer-c8)"><g transform="translate(-8 126)"><rect x="0" y="0" width="275" height="82" fill="#000000" />
+<rect x="0" y="0" width="275" height="14" fill="#0e0a13" />
+<rect x="0" y="13" width="275" height="1" fill="#ff2cff" class="glow" />
+<rect x="274" y="0" width="1" height="14" fill="#ff2cff" class="glow" />
+<rect x="0" y="15" width="275" height="14" fill="#0e0a13" />
+<rect x="0" y="15" width="275" height="1" fill="#ff2cff" class="glow" />
+<rect x="0" y="28" width="275" height="1" fill="#ff2cff" class="glow" />
+<rect x="274" y="15" width="1" height="14" fill="#ff2cff" class="glow" />
+<rect x="264.5" y="18.5" width="8" height="8" rx="1.5" fill="url(#eq_ex-g0)" stroke="#ff2cff" class="glow-stroke" />
+</g></g>
+<!-- shade_bars.eq slider volume thumb_thirds -->
+<g clip-path="url(#equalizer-c9)"><g transform="translate(268 111)"><rect x="0" y="0" width="275" height="82" fill="#000000" />
+<rect x="0" y="15" width="275" height="14" fill="#0e0a13" />
+<rect x="0" y="28" width="275" height="1" fill="#ff2cff" class="glow" />
+<rect x="0" y="15" width="1" height="14" fill="#ff2cff" class="glow" />
+<rect x="1" y="30" width="3" height="1" fill="#b01cc0" class="glow-mid" />
+<rect x="1" y="31" width="3" height="6" fill="#303030" />
+<rect x="2" y="32" width="1" height="4" fill="#5e5e5e" />
+<rect x="4" y="30" width="3" height="1" fill="#ff2cff" class="glow" />
+<rect x="4" y="31" width="3" height="6" fill="#303030" />
+<rect x="5" y="32" width="1" height="4" fill="#5e5e5e" />
+<rect x="1.5" y="38.5" width="8" height="8" rx="1.5" fill="url(#eq_ex-g1)" stroke="#ffb0ff" class="glow-light-stroke" />
+</g></g>
+<!-- shade_bars.eq slider volume thumb_thirds -->
+<g clip-path="url(#equalizer-c10)"><g transform="translate(270 111)"><rect x="0" y="0" width="275" height="82" fill="#000000" />
+<rect x="0" y="15" width="275" height="14" fill="#0e0a13" />
+<rect x="0" y="28" width="275" height="1" fill="#ff2cff" class="glow" />
+<rect x="1" y="30" width="3" height="1" fill="#b01cc0" class="glow-mid" />
+<rect x="1" y="31" width="3" height="6" fill="#303030" />
+<rect x="2" y="32" width="1" height="4" fill="#5e5e5e" />
+<rect x="4" y="30" width="3" height="1" fill="#ff2cff" class="glow" />
+<rect x="4" y="31" width="3" height="6" fill="#303030" />
+<rect x="5" y="32" width="1" height="4" fill="#5e5e5e" />
+<rect x="7" y="30" width="3" height="1" fill="#ffb0ff" class="glow-light" />
+<rect x="7" y="31" width="3" height="6" fill="#303030" />
+<rect x="8" y="32" width="1" height="4" fill="#5e5e5e" />
+<rect x="1.5" y="38.5" width="8" height="8" rx="1.5" fill="url(#eq_ex-g1)" stroke="#ffb0ff" class="glow-light-stroke" />
+</g></g>
+<!-- shade_bars.eq slider volume thumb_thirds -->
+<g clip-path="url(#equalizer-c11)"><g transform="translate(-7 127)"><rect x="0" y="0" width="275" height="82" fill="#000000" />
+<rect x="0" y="15" width="275" height="14" fill="#0e0a13" />
+<rect x="0" y="28" width="275" height="1" fill="#ff2cff" class="glow" />
+<rect x="4" y="30" width="3" height="1" fill="#ff2cff" class="glow" />
+<rect x="4" y="31" width="3" height="6" fill="#303030" />
+<rect x="5" y="32" width="1" height="4" fill="#5e5e5e" />
+<rect x="7" y="30" width="3" height="1" fill="#ffb0ff" class="glow-light" />
+<rect x="7" y="31" width="3" height="6" fill="#303030" />
+<rect x="8" y="32" width="1" height="4" fill="#5e5e5e" />
+<rect x="11" y="30" width="3" height="1" fill="#ffb0ff" class="glow-light" />
+<rect x="11" y="31" width="3" height="6" fill="#303030" />
+<rect x="1.5" y="38.5" width="8" height="8" rx="1.5" fill="url(#eq_ex-g1)" stroke="#ffb0ff" class="glow-light-stroke" />
+<rect x="11.5" y="38.5" width="8" height="8" rx="1.5" fill="url(#eq_ex-g1)" stroke="#ffb0ff" class="glow-light-stroke" />
+</g></g>
+<!-- shade_bars.eq slider balance thumb_thirds -->
+<g clip-path="url(#equalizer-c12)"><g transform="translate(-6 127)"><rect x="0" y="0" width="275" height="82" fill="#000000" />
+<rect x="0" y="15" width="275" height="14" fill="#0e0a13" />
+<rect x="0" y="28" width="275" height="1" fill="#ff2cff" class="glow" />
+<rect x="7" y="30" width="3" height="1" fill="#ffb0ff" class="glow-light" />
+<rect x="7" y="31" width="3" height="6" fill="#303030" />
+<rect x="11" y="30" width="3" height="1" fill="#ffb0ff" class="glow-light" />
+<rect x="11" y="31" width="3" height="6" fill="#303030" />
+<rect x="12" y="32" width="1" height="4" fill="#5e5e5e" />
+<rect x="14" y="30" width="3" height="1" fill="#ffb0ff" class="glow-light" />
+<rect x="14" y="31" width="3" height="6" fill="#303030" />
+<rect x="15" y="32" width="1" height="4" fill="#5e5e5e" />
+<rect x="1.5" y="38.5" width="8" height="8" rx="1.5" fill="url(#eq_ex-g1)" stroke="#ffb0ff" class="glow-light-stroke" />
+<rect x="11.5" y="38.5" width="8" height="8" rx="1.5" fill="url(#eq_ex-g1)" stroke="#ffb0ff" class="glow-light-stroke" />
+</g></g>
+<!-- shade_bars.eq slider balance thumb_thirds -->
+<g clip-path="url(#equalizer-c13)"><g transform="translate(-4 127)"><rect x="0" y="0" width="275" height="82" fill="#000000" />
+<rect x="0" y="15" width="275" height="14" fill="#0e0a13" />
+<rect x="0" y="28" width="275" height="1" fill="#ff2cff" class="glow" />
+<rect x="11" y="30" width="3" height="1" fill="#ffb0ff" class="glow-light" />
+<rect x="11" y="31" width="3" height="6" fill="#303030" />
+<rect x="12" y="32" width="1" height="4" fill="#5e5e5e" />
+<rect x="14" y="30" width="3" height="1" fill="#ffb0ff" class="glow-light" />
+<rect x="14" y="31" width="3" height="6" fill="#303030" />
+<rect x="15" y="32" width="1" height="4" fill="#5e5e5e" />
+<rect x="17" y="30" width="3" height="1" fill="#ffb0ff" class="glow-light" />
+<rect x="17" y="31" width="3" height="6" fill="#303030" />
+<rect x="18" y="32" width="1" height="4" fill="#5e5e5e" />
+<rect x="11.5" y="38.5" width="8" height="8" rx="1.5" fill="url(#eq_ex-g1)" stroke="#ffb0ff" class="glow-light-stroke" />
+</g></g>
+<!-- shade_bars.eq slider balance thumb_thirds -->
+<g clip-path="url(#equalizer-c14)"><g transform="translate(-2 127)"><rect x="0" y="0" width="275" height="82" fill="#000000" />
+<rect x="0" y="15" width="275" height="14" fill="#0e0a13" />
+<rect x="0" y="28" width="275" height="1" fill="#ff2cff" class="glow" />
+<rect x="14" y="30" width="3" height="1" fill="#ffb0ff" class="glow-light" />
+<rect x="14" y="31" width="3" height="6" fill="#303030" />
+<rect x="15" y="32" width="1" height="4" fill="#5e5e5e" />
+<rect x="17" y="30" width="3" height="1" fill="#ffb0ff" class="glow-light" />
+<rect x="17" y="31" width="3" height="6" fill="#303030" />
+<rect x="18" y="32" width="1" height="4" fill="#5e5e5e" />
+<rect x="11.5" y="38.5" width="8" height="8" rx="1.5" fill="url(#eq_ex-g1)" stroke="#ffb0ff" class="glow-light-stroke" />
+</g></g>
+<!-- equalizer normal eq-graph preamp -->
+<g clip-path="url(#equalizer-c15)"><g transform="translate(20 -157)"><rect x="0" y="0" width="275" height="315" fill="#000000" />
+<rect x="0" y="294" width="113" height="19" fill="#000000" />
+<path d="M24 297L2 312M28.06 297L8.81 312M32.12 297L15.62 312M36.19 297L22.44 312M40.25 297L29.25 312M44.31 297L36.06 312M48.38 297L42.88 312M52.44 297L49.69 312M56.5 297L56.5 312M60.56 297L63.31 312M64.62 297L70.12 312M68.69 297L76.94 312M72.75 297L83.75 312M76.81 297L90.56 312M80.88 297L97.38 312M84.94 297L104.19 312M89 297L111 312M2 312H111" fill="none" stroke="#2a8cff" stroke-width="0.6" class="ink-stroke" />
+<rect x="0" y="314" width="113" height="1" fill="#b01cc0" class="glow-mid" />
+</g></g>
+</svg>

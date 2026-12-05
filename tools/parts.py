@@ -175,6 +175,7 @@ def title_name(p, text, x0, x1, y, focused):
 
 
 # Where a window's title buttons are, from its right end; Main Menu from its left
+EDGE = 2  # how much further from the right end than the classic layout the title buttons sit
 RIGHT_BUTTONS = {"min": 31, "shade": 21, "unshade": 21, "close": 11}
 MENU_X = 6
 RULES_FROM, RULES_TO = 6, 4  # the name's room's margins: from the left end (or after Main Menu), up to the first button

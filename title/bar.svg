@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="280" height="14" viewBox="0 0 280 14">
+<defs>
+<linearGradient id="titlebar-g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#24032c" class="glow-deep-stop" /><stop offset="1" stop-color="#06010a" /></linearGradient>
+
+<linearGradient id="titlebar-g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5c0a68" class="glow-dim-stop" /><stop offset="1" stop-color="#24032c" class="glow-deep-stop" /></linearGradient>
+
+<clipPath id="title-bar-c0"><rect x="0" y="0" width="3" height="14" /></clipPath>
+<clipPath id="title-bar-c1"><rect x="5" y="0" width="3" height="14" /></clipPath>
+<clipPath id="title-bar-c2"><rect x="10" y="0" width="2" height="14" /></clipPath>
+<clipPath id="title-bar-c3"><rect x="14" y="0" width="2" height="14" /></clipPath>
+<clipPath id="title-bar-c4"><rect x="18" y="0" width="1" height="14" /></clipPath>
+<clipPath id="title-bar-c5"><rect x="21" y="0" width="1" height="14" /></clipPath>
+</defs>
+<!-- bars.title left -->
+<g clip-path="url(#title-bar-c0)"><g transform="translate(-27 0)"><rect x="0" y="0" width="344" height="87" fill="#000000" />
+<rect x="18.5" y="0.5" width="8" height="8" rx="1.5" fill="url(#titlebar-g0)" stroke="#ff2cff" class="glow-stroke" />
+<rect x="18.5" y="9.5" width="8" height="8" rx="1.5" fill="url(#titlebar-g1)" stroke="#ffb0ff" class="glow-light-stroke" />
+<rect x="27" y="0" width="275" height="14" fill="#0e0a13" />
+<rect x="27" y="0" width="275" height="1" fill="#ff2cff" class="glow" />
+<rect x="27" y="0" width="1" height="14" fill="#ff2cff" class="glow" />
+<rect x="27" y="15" width="275" height="14" fill="#0e0a13" />
+<rect x="27" y="15" width="275" height="1" fill="#ff2cff" class="glow" />
+<rect x="27" y="15" width="1" height="14" fill="#ff2cff" class="glow" />
+</g></g>
+<!-- bars.title left -->
+<g clip-path="url(#title-bar-c1)"><g transform="translate(-22 -15)"><rect x="0" y="0" width="344" height="87" fill="#000000" />
+<rect x="18.5" y="9.5" width="8" height="8" rx="1.5" fill="url(#titlebar-g1)" stroke="#ffb0ff" class="glow-light-stroke" />
+<rect x="27" y="0" width="275" height="14" fill="#0e0a13" />
+<rect x="27" y="0" width="1" height="14" fill="#ff2cff" class="glow" />
+<rect x="27" y="15" width="275" height="14" fill="#0e0a13" />
+<rect x="27" y="15" width="275" height="1" fill="#ff2cff" class="glow" />
+<rect x="27" y="15" width="1" height="14" fill="#ff2cff" class="glow" />
+<rect x="27" y="29" width="275" height="14" fill="#0e0a13" />
+<rect x="27" y="29" width="275" height="1" fill="#ff2cff" class="glow" />
+<rect x="27" y="29" width="1" height="14" fill="#ff2cff" class="glow" />
+</g></g>
+<!-- bars.title right -->
+<g clip-path="url(#title-bar-c2)"><g transform="translate(-290 0)"><rect x="0" y="0" width="344" height="87" fill="#000000" />
+<rect x="27" y="0" width="275" height="14" fill="#0e0a13" />
+<rect x="27" y="0" width="275" height="1" fill="#ff2cff" class="glow" />
+<rect x="301" y="0" width="1" height="14" fill="#ff2cff" class="glow" />
+<rect x="291.5" y="3.5" width="8" height="8" rx="1.5" fill="url(#titlebar-g0)" stroke="#ff2cff" class="glow-stroke" />
+<rect x="27" y="15" width="275" height="14" fill="#0e0a13" />
+<rect x="27" y="15" width="275" height="1" fill="#ff2cff" class="glow" />
+<rect x="301" y="15" width="1" height="14" fill="#ff2cff" class="glow" />
+</g></g>
+<!-- bars.title right -->
+<g clip-path="url(#title-bar-c3)"><g transform="translate(-286 -15)"><rect x="0" y="0" width="344" height="87" fill="#000000" />
+<rect x="27" y="0" width="275" height="14" fill="#0e0a13" />
+<rect x="301" y="0" width="1" height="14" fill="#ff2cff" class="glow" />
+<rect x="27" y="15" width="275" height="14" fill="#0e0a13" />
+<rect x="27" y="15" width="275" height="1" fill="#ff2cff" class="glow" />
+<rect x="301" y="15" width="1" height="14" fill="#ff2cff" class="glow" />
+<rect x="291.5" y="18.5" width="8" height="8" rx="1.5" fill="url(#titlebar-g0)" stroke="#ff2cff" class="glow-stroke" />
+<rect x="27" y="29" width="275" height="14" fill="#0e0a13" />
+<rect x="27" y="29" width="275" height="1" fill="#ff2cff" class="glow" />
+<rect x="301" y="29" width="1" height="14" fill="#ff2cff" class="glow" />
+</g></g>
+<!-- bars.title left_buttons; bars.title left_fill; bars.title title_left; bars.title title_back; bars.title title_right; bars.title right_fill; bars.title right_buttons -->
+<g clip-path="url(#title-bar-c4)"><g transform="translate(-12 0)"><rect x="0" y="0" width="344" height="87" fill="#000000" />
+<rect x="27" y="0" width="275" height="14" fill="#0e0a13" />
+<rect x="27" y="0" width="275" height="1" fill="#ff2cff" class="glow" />
+<rect x="27" y="15" width="275" height="14" fill="#0e0a13" />
+<rect x="27" y="15" width="275" height="1" fill="#ff2cff" class="glow" />
+</g></g>
+<!-- bars.title left_buttons; bars.title left_fill; bars.title title_left; bars.title title_back; bars.title title_right; bars.title right_fill; bars.title right_buttons -->
+<g clip-path="url(#title-bar-c5)"><g transform="translate(-9 -15)"><rect x="0" y="0" width="344" height="87" fill="#000000" />
+<rect x="27" y="0" width="275" height="14" fill="#0e0a13" />
+<rect x="27" y="15" width="275" height="14" fill="#0e0a13" />
+<rect x="27" y="15" width="275" height="1" fill="#ff2cff" class="glow" />
+<rect x="27" y="29" width="275" height="14" fill="#0e0a13" />
+<rect x="27" y="29" width="275" height="1" fill="#ff2cff" class="glow" />
+</g></g>
+</svg>

@@ -1,0 +1,196 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="280" height="36" viewBox="0 0 280 36">
+<defs>
+<filter id="cbuttons-glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="1" /></filter>
+
+<linearGradient id="cbuttons-g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#24032c" class="glow-deep-stop" /><stop offset="1" stop-color="#06010a" /></linearGradient>
+
+<linearGradient id="cbuttons-g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5c0a68" class="glow-dim-stop" /><stop offset="1" stop-color="#24032c" class="glow-deep-stop" /></linearGradient>
+
+<clipPath id="controls-transport-c0"><rect x="0" y="0" width="23" height="18" /></clipPath>
+<clipPath id="controls-transport-c1"><rect x="25" y="0" width="23" height="18" /></clipPath>
+<clipPath id="controls-transport-c2"><rect x="50" y="0" width="23" height="18" /></clipPath>
+<clipPath id="controls-transport-c3"><rect x="75" y="0" width="23" height="18" /></clipPath>
+<clipPath id="controls-transport-c4"><rect x="100" y="0" width="23" height="18" /></clipPath>
+<clipPath id="controls-transport-c5"><rect x="125" y="0" width="23" height="18" /></clipPath>
+<clipPath id="controls-transport-c6"><rect x="150" y="0" width="23" height="18" /></clipPath>
+<clipPath id="controls-transport-c7"><rect x="175" y="0" width="23" height="18" /></clipPath>
+<clipPath id="controls-transport-c8"><rect x="200" y="0" width="22" height="18" /></clipPath>
+<clipPath id="controls-transport-c9"><rect x="224" y="0" width="22" height="18" /></clipPath>
+<clipPath id="controls-transport-c10"><rect x="248" y="0" width="22" height="16" /></clipPath>
+<clipPath id="controls-transport-c11"><rect x="0" y="20" width="22" height="16" /></clipPath>
+</defs>
+<!-- main normal button previous normal; main bar button previous normal; library normal button previous normal -->
+<g clip-path="url(#controls-transport-c0)"><g transform="translate(0 0)"><rect x="0" y="0" width="136" height="36" fill="#000000" />
+<rect x="1.5" y="1.5" width="20" height="15" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="0.85" filter="url(#cbuttons-glow)" class="glow-stroke" />
+<rect x="1.5" y="1.5" width="20" height="15" rx="2.5" fill="url(#cbuttons-g1)" stroke="#ff2cff" class="glow-stroke" />
+<path d="M6 5h2v8h-2zM16 5L9 9L16 13Z" fill="#2a8cff" class="ink" />
+<rect x="1.5" y="19.5" width="20" height="15" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="1" filter="url(#cbuttons-glow)" class="glow-stroke" />
+<rect x="1.5" y="19.5" width="20" height="15" rx="2.5" fill="url(#cbuttons-g2)" stroke="#ffb0ff" class="glow-light-stroke" />
+<rect x="24.5" y="1.5" width="20" height="15" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="0.85" filter="url(#cbuttons-glow)" class="glow-stroke" />
+<rect x="24.5" y="1.5" width="20" height="15" rx="2.5" fill="url(#cbuttons-g1)" stroke="#ff2cff" class="glow-stroke" />
+<rect x="24.5" y="19.5" width="20" height="15" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="1" filter="url(#cbuttons-glow)" class="glow-stroke" />
+<rect x="24.5" y="19.5" width="20" height="15" rx="2.5" fill="url(#cbuttons-g2)" stroke="#ffb0ff" class="glow-light-stroke" />
+</g></g>
+<!-- main normal button play normal; main bar button play normal; library normal button library-play normal -->
+<g clip-path="url(#controls-transport-c1)"><g transform="translate(2 0)"><rect x="0" y="0" width="136" height="36" fill="#000000" />
+<rect x="1.5" y="1.5" width="20" height="15" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="0.85" filter="url(#cbuttons-glow)" class="glow-stroke" />
+<rect x="1.5" y="1.5" width="20" height="15" rx="2.5" fill="url(#cbuttons-g1)" stroke="#ff2cff" class="glow-stroke" />
+<rect x="1.5" y="19.5" width="20" height="15" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="1" filter="url(#cbuttons-glow)" class="glow-stroke" />
+<rect x="1.5" y="19.5" width="20" height="15" rx="2.5" fill="url(#cbuttons-g2)" stroke="#ffb0ff" class="glow-light-stroke" />
+<rect x="24.5" y="1.5" width="20" height="15" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="0.85" filter="url(#cbuttons-glow)" class="glow-stroke" />
+<rect x="24.5" y="1.5" width="20" height="15" rx="2.5" fill="url(#cbuttons-g1)" stroke="#ff2cff" class="glow-stroke" />
+<path d="M31 5L38 9L31 13Z" fill="#2a8cff" class="ink" />
+<rect x="24.5" y="19.5" width="20" height="15" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="1" filter="url(#cbuttons-glow)" class="glow-stroke" />
+<rect x="24.5" y="19.5" width="20" height="15" rx="2.5" fill="url(#cbuttons-g2)" stroke="#ffb0ff" class="glow-light-stroke" />
+<rect x="47.5" y="1.5" width="20" height="15" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="0.85" filter="url(#cbuttons-glow)" class="glow-stroke" />
+<rect x="47.5" y="1.5" width="20" height="15" rx="2.5" fill="url(#cbuttons-g1)" stroke="#ff2cff" class="glow-stroke" />
+<rect x="47.5" y="19.5" width="20" height="15" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="1" filter="url(#cbuttons-glow)" class="glow-stroke" />
+<rect x="47.5" y="19.5" width="20" height="15" rx="2.5" fill="url(#cbuttons-g2)" stroke="#ffb0ff" class="glow-light-stroke" />
+</g></g>
+<!-- main normal button pause normal; main bar button pause normal; library normal button pause normal -->
+<g clip-path="url(#controls-transport-c2)"><g transform="translate(4 0)"><rect x="0" y="0" width="136" height="36" fill="#000000" />
+<rect x="24.5" y="1.5" width="20" height="15" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="0.85" filter="url(#cbuttons-glow)" class="glow-stroke" />
+<rect x="24.5" y="1.5" width="20" height="15" rx="2.5" fill="url(#cbuttons-g1)" stroke="#ff2cff" class="glow-stroke" />
+<rect x="24.5" y="19.5" width="20" height="15" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="1" filter="url(#cbuttons-glow)" class="glow-stroke" />
+<rect x="24.5" y="19.5" width="20" height="15" rx="2.5" fill="url(#cbuttons-g2)" stroke="#ffb0ff" class="glow-light-stroke" />
+<rect x="47.5" y="1.5" width="20" height="15" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="0.85" filter="url(#cbuttons-glow)" class="glow-stroke" />
+<rect x="47.5" y="1.5" width="20" height="15" rx="2.5" fill="url(#cbuttons-g1)" stroke="#ff2cff" class="glow-stroke" />
+<path d="M53 5h3v8h-3zM58 5h3v8h-3z" fill="#2a8cff" class="ink" />
+<rect x="47.5" y="19.5" width="20" height="15" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="1" filter="url(#cbuttons-glow)" class="glow-stroke" />
+<rect x="47.5" y="19.5" width="20" height="15" rx="2.5" fill="url(#cbuttons-g2)" stroke="#ffb0ff" class="glow-light-stroke" />
+<rect x="70.5" y="1.5" width="20" height="15" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="0.85" filter="url(#cbuttons-glow)" class="glow-stroke" />
+<rect x="70.5" y="1.5" width="20" height="15" rx="2.5" fill="url(#cbuttons-g1)" stroke="#ff2cff" class="glow-stroke" />
+<rect x="70.5" y="19.5" width="20" height="15" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="1" filter="url(#cbuttons-glow)" class="glow-stroke" />
+<rect x="70.5" y="19.5" width="20" height="15" rx="2.5" fill="url(#cbuttons-g2)" stroke="#ffb0ff" class="glow-light-stroke" />
+</g></g>
+<!-- main normal button stop normal; main bar button stop normal; library normal button stop normal -->
+<g clip-path="url(#controls-transport-c3)"><g transform="translate(6 0)"><rect x="0" y="0" width="136" height="36" fill="#000000" />
+<rect x="47.5" y="1.5" width="20" height="15" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="0.85" filter="url(#cbuttons-glow)" class="glow-stroke" />
+<rect x="47.5" y="1.5" width="20" height="15" rx="2.5" fill="url(#cbuttons-g1)" stroke="#ff2cff" class="glow-stroke" />
+<rect x="47.5" y="19.5" width="20" height="15" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="1" filter="url(#cbuttons-glow)" class="glow-stroke" />
+<rect x="47.5" y="19.5" width="20" height="15" rx="2.5" fill="url(#cbuttons-g2)" stroke="#ffb0ff" class="glow-light-stroke" />
+<rect x="70.5" y="1.5" width="20" height="15" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="0.85" filter="url(#cbuttons-glow)" class="glow-stroke" />
+<rect x="70.5" y="1.5" width="20" height="15" rx="2.5" fill="url(#cbuttons-g1)" stroke="#ff2cff" class="glow-stroke" />
+<path d="M76 5h8v8h-8z" fill="#2a8cff" class="ink" />
+<rect x="70.5" y="19.5" width="20" height="15" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="1" filter="url(#cbuttons-glow)" class="glow-stroke" />
+<rect x="70.5" y="19.5" width="20" height="15" rx="2.5" fill="url(#cbuttons-g2)" stroke="#ffb0ff" class="glow-light-stroke" />
+<rect x="93.5" y="1.5" width="19" height="15" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="0.85" filter="url(#cbuttons-glow)" class="glow-stroke" />
+<rect x="93.5" y="1.5" width="19" height="15" rx="2.5" fill="url(#cbuttons-g1)" stroke="#ff2cff" class="glow-stroke" />
+<rect x="93.5" y="19.5" width="19" height="15" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="1" filter="url(#cbuttons-glow)" class="glow-stroke" />
+<rect x="93.5" y="19.5" width="19" height="15" rx="2.5" fill="url(#cbuttons-g2)" stroke="#ffb0ff" class="glow-light-stroke" />
+</g></g>
+<!-- main normal button previous pressed; main bar button previous pressed; library normal button previous pressed -->
+<g clip-path="url(#controls-transport-c4)"><g transform="translate(100 -18)"><rect x="0" y="0" width="136" height="36" fill="#000000" />
+<rect x="1.5" y="1.5" width="20" height="15" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="0.85" filter="url(#cbuttons-glow)" class="glow-stroke" />
+<rect x="1.5" y="1.5" width="20" height="15" rx="2.5" fill="url(#cbuttons-g1)" stroke="#ff2cff" class="glow-stroke" />
+<rect x="1.5" y="19.5" width="20" height="15" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="1" filter="url(#cbuttons-glow)" class="glow-stroke" />
+<rect x="1.5" y="19.5" width="20" height="15" rx="2.5" fill="url(#cbuttons-g2)" stroke="#ffb0ff" class="glow-light-stroke" />
+<path d="M6 23h2v8h-2zM16 23L9 27L16 31Z" fill="#a8d4ff" class="ink-light" />
+<rect x="24.5" y="1.5" width="20" height="15" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="0.85" filter="url(#cbuttons-glow)" class="glow-stroke" />
+<rect x="24.5" y="1.5" width="20" height="15" rx="2.5" fill="url(#cbuttons-g1)" stroke="#ff2cff" class="glow-stroke" />
+<rect x="24.5" y="19.5" width="20" height="15" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="1" filter="url(#cbuttons-glow)" class="glow-stroke" />
+<rect x="24.5" y="19.5" width="20" height="15" rx="2.5" fill="url(#cbuttons-g2)" stroke="#ffb0ff" class="glow-light-stroke" />
+</g></g>
+<!-- main normal button play pressed; main bar button play pressed; library normal button library-play pressed -->
+<g clip-path="url(#controls-transport-c5)"><g transform="translate(102 -18)"><rect x="0" y="0" width="136" height="36" fill="#000000" />
+<rect x="1.5" y="1.5" width="20" height="15" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="0.85" filter="url(#cbuttons-glow)" class="glow-stroke" />
+<rect x="1.5" y="1.5" width="20" height="15" rx="2.5" fill="url(#cbuttons-g1)" stroke="#ff2cff" class="glow-stroke" />
+<rect x="1.5" y="19.5" width="20" height="15" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="1" filter="url(#cbuttons-glow)" class="glow-stroke" />
+<rect x="1.5" y="19.5" width="20" height="15" rx="2.5" fill="url(#cbuttons-g2)" stroke="#ffb0ff" class="glow-light-stroke" />
+<rect x="24.5" y="1.5" width="20" height="15" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="0.85" filter="url(#cbuttons-glow)" class="glow-stroke" />
+<rect x="24.5" y="1.5" width="20" height="15" rx="2.5" fill="url(#cbuttons-g1)" stroke="#ff2cff" class="glow-stroke" />
+<rect x="24.5" y="19.5" width="20" height="15" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="1" filter="url(#cbuttons-glow)" class="glow-stroke" />
+<rect x="24.5" y="19.5" width="20" height="15" rx="2.5" fill="url(#cbuttons-g2)" stroke="#ffb0ff" class="glow-light-stroke" />
+<path d="M31 23L38 27L31 31Z" fill="#a8d4ff" class="ink-light" />
+<rect x="47.5" y="1.5" width="20" height="15" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="0.85" filter="url(#cbuttons-glow)" class="glow-stroke" />
+<rect x="47.5" y="1.5" width="20" height="15" rx="2.5" fill="url(#cbuttons-g1)" stroke="#ff2cff" class="glow-stroke" />
+<rect x="47.5" y="19.5" width="20" height="15" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="1" filter="url(#cbuttons-glow)" class="glow-stroke" />
+<rect x="47.5" y="19.5" width="20" height="15" rx="2.5" fill="url(#cbuttons-g2)" stroke="#ffb0ff" class="glow-light-stroke" />
+</g></g>
+<!-- main normal button pause pressed; main bar button pause pressed; library normal button pause pressed -->
+<g clip-path="url(#controls-transport-c6)"><g transform="translate(104 -18)"><rect x="0" y="0" width="136" height="36" fill="#000000" />
+<rect x="24.5" y="1.5" width="20" height="15" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="0.85" filter="url(#cbuttons-glow)" class="glow-stroke" />
+<rect x="24.5" y="1.5" width="20" height="15" rx="2.5" fill="url(#cbuttons-g1)" stroke="#ff2cff" class="glow-stroke" />
+<rect x="24.5" y="19.5" width="20" height="15" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="1" filter="url(#cbuttons-glow)" class="glow-stroke" />
+<rect x="24.5" y="19.5" width="20" height="15" rx="2.5" fill="url(#cbuttons-g2)" stroke="#ffb0ff" class="glow-light-stroke" />
+<rect x="47.5" y="1.5" width="20" height="15" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="0.85" filter="url(#cbuttons-glow)" class="glow-stroke" />
+<rect x="47.5" y="1.5" width="20" height="15" rx="2.5" fill="url(#cbuttons-g1)" stroke="#ff2cff" class="glow-stroke" />
+<rect x="47.5" y="19.5" width="20" height="15" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="1" filter="url(#cbuttons-glow)" class="glow-stroke" />
+<rect x="47.5" y="19.5" width="20" height="15" rx="2.5" fill="url(#cbuttons-g2)" stroke="#ffb0ff" class="glow-light-stroke" />
+<path d="M53 23h3v8h-3zM58 23h3v8h-3z" fill="#a8d4ff" class="ink-light" />
+<rect x="70.5" y="1.5" width="20" height="15" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="0.85" filter="url(#cbuttons-glow)" class="glow-stroke" />
+<rect x="70.5" y="1.5" width="20" height="15" rx="2.5" fill="url(#cbuttons-g1)" stroke="#ff2cff" class="glow-stroke" />
+<rect x="70.5" y="19.5" width="20" height="15" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="1" filter="url(#cbuttons-glow)" class="glow-stroke" />
+<rect x="70.5" y="19.5" width="20" height="15" rx="2.5" fill="url(#cbuttons-g2)" stroke="#ffb0ff" class="glow-light-stroke" />
+</g></g>
+<!-- main normal button stop pressed; main bar button stop pressed; library normal button stop pressed -->
+<g clip-path="url(#controls-transport-c7)"><g transform="translate(106 -18)"><rect x="0" y="0" width="136" height="36" fill="#000000" />
+<rect x="47.5" y="1.5" width="20" height="15" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="0.85" filter="url(#cbuttons-glow)" class="glow-stroke" />
+<rect x="47.5" y="1.5" width="20" height="15" rx="2.5" fill="url(#cbuttons-g1)" stroke="#ff2cff" class="glow-stroke" />
+<rect x="47.5" y="19.5" width="20" height="15" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="1" filter="url(#cbuttons-glow)" class="glow-stroke" />
+<rect x="47.5" y="19.5" width="20" height="15" rx="2.5" fill="url(#cbuttons-g2)" stroke="#ffb0ff" class="glow-light-stroke" />
+<rect x="70.5" y="1.5" width="20" height="15" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="0.85" filter="url(#cbuttons-glow)" class="glow-stroke" />
+<rect x="70.5" y="1.5" width="20" height="15" rx="2.5" fill="url(#cbuttons-g1)" stroke="#ff2cff" class="glow-stroke" />
+<rect x="70.5" y="19.5" width="20" height="15" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="1" filter="url(#cbuttons-glow)" class="glow-stroke" />
+<rect x="70.5" y="19.5" width="20" height="15" rx="2.5" fill="url(#cbuttons-g2)" stroke="#ffb0ff" class="glow-light-stroke" />
+<path d="M76 23h8v8h-8z" fill="#a8d4ff" class="ink-light" />
+<rect x="93.5" y="1.5" width="19" height="15" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="0.85" filter="url(#cbuttons-glow)" class="glow-stroke" />
+<rect x="93.5" y="1.5" width="19" height="15" rx="2.5" fill="url(#cbuttons-g1)" stroke="#ff2cff" class="glow-stroke" />
+<rect x="93.5" y="19.5" width="19" height="15" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="1" filter="url(#cbuttons-glow)" class="glow-stroke" />
+<rect x="93.5" y="19.5" width="19" height="15" rx="2.5" fill="url(#cbuttons-g2)" stroke="#ffb0ff" class="glow-light-stroke" />
+</g></g>
+<!-- main normal button next normal; main bar button next normal; library normal button next normal -->
+<g clip-path="url(#controls-transport-c8)"><g transform="translate(108 0)"><rect x="0" y="0" width="136" height="36" fill="#000000" />
+<rect x="70.5" y="1.5" width="20" height="15" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="0.85" filter="url(#cbuttons-glow)" class="glow-stroke" />
+<rect x="70.5" y="1.5" width="20" height="15" rx="2.5" fill="url(#cbuttons-g1)" stroke="#ff2cff" class="glow-stroke" />
+<rect x="70.5" y="19.5" width="20" height="15" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="1" filter="url(#cbuttons-glow)" class="glow-stroke" />
+<rect x="70.5" y="19.5" width="20" height="15" rx="2.5" fill="url(#cbuttons-g2)" stroke="#ffb0ff" class="glow-light-stroke" />
+<rect x="93.5" y="1.5" width="19" height="15" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="0.85" filter="url(#cbuttons-glow)" class="glow-stroke" />
+<rect x="93.5" y="1.5" width="19" height="15" rx="2.5" fill="url(#cbuttons-g1)" stroke="#ff2cff" class="glow-stroke" />
+<path d="M98 5L105 9L98 13ZM106 5h2v8h-2z" fill="#2a8cff" class="ink" />
+<rect x="93.5" y="19.5" width="19" height="15" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="1" filter="url(#cbuttons-glow)" class="glow-stroke" />
+<rect x="93.5" y="19.5" width="19" height="15" rx="2.5" fill="url(#cbuttons-g2)" stroke="#ffb0ff" class="glow-light-stroke" />
+<rect x="115.5" y="1.5" width="19" height="13" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="0.85" filter="url(#cbuttons-glow)" class="glow-stroke" />
+<rect x="115.5" y="1.5" width="19" height="13" rx="2.5" fill="url(#cbuttons-g1)" stroke="#ff2cff" class="glow-stroke" />
+<rect x="115.5" y="17.5" width="19" height="13" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="1" filter="url(#cbuttons-glow)" class="glow-stroke" />
+<rect x="115.5" y="17.5" width="19" height="13" rx="2.5" fill="url(#cbuttons-g2)" stroke="#ffb0ff" class="glow-light-stroke" />
+</g></g>
+<!-- main normal button next pressed; main bar button next pressed; library normal button next pressed -->
+<g clip-path="url(#controls-transport-c9)"><g transform="translate(132 -18)"><rect x="0" y="0" width="136" height="36" fill="#000000" />
+<rect x="70.5" y="1.5" width="20" height="15" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="0.85" filter="url(#cbuttons-glow)" class="glow-stroke" />
+<rect x="70.5" y="1.5" width="20" height="15" rx="2.5" fill="url(#cbuttons-g1)" stroke="#ff2cff" class="glow-stroke" />
+<rect x="70.5" y="19.5" width="20" height="15" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="1" filter="url(#cbuttons-glow)" class="glow-stroke" />
+<rect x="70.5" y="19.5" width="20" height="15" rx="2.5" fill="url(#cbuttons-g2)" stroke="#ffb0ff" class="glow-light-stroke" />
+<rect x="93.5" y="1.5" width="19" height="15" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="0.85" filter="url(#cbuttons-glow)" class="glow-stroke" />
+<rect x="93.5" y="1.5" width="19" height="15" rx="2.5" fill="url(#cbuttons-g1)" stroke="#ff2cff" class="glow-stroke" />
+<rect x="93.5" y="19.5" width="19" height="15" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="1" filter="url(#cbuttons-glow)" class="glow-stroke" />
+<rect x="93.5" y="19.5" width="19" height="15" rx="2.5" fill="url(#cbuttons-g2)" stroke="#ffb0ff" class="glow-light-stroke" />
+<path d="M98 23L105 27L98 31ZM106 23h2v8h-2z" fill="#a8d4ff" class="ink-light" />
+<rect x="115.5" y="1.5" width="19" height="13" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="0.85" filter="url(#cbuttons-glow)" class="glow-stroke" />
+<rect x="115.5" y="17.5" width="19" height="13" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="1" filter="url(#cbuttons-glow)" class="glow-stroke" />
+<rect x="115.5" y="17.5" width="19" height="13" rx="2.5" fill="url(#cbuttons-g2)" stroke="#ffb0ff" class="glow-light-stroke" />
+</g></g>
+<!-- main normal button open-file normal; main bar button open-file normal; library normal button open-file normal -->
+<g clip-path="url(#controls-transport-c10)"><g transform="translate(134 0)"><rect x="0" y="0" width="136" height="36" fill="#000000" />
+<rect x="93.5" y="1.5" width="19" height="15" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="0.85" filter="url(#cbuttons-glow)" class="glow-stroke" />
+<rect x="93.5" y="1.5" width="19" height="15" rx="2.5" fill="url(#cbuttons-g1)" stroke="#ff2cff" class="glow-stroke" />
+<rect x="93.5" y="19.5" width="19" height="15" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="1" filter="url(#cbuttons-glow)" class="glow-stroke" />
+<rect x="115.5" y="1.5" width="19" height="13" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="0.85" filter="url(#cbuttons-glow)" class="glow-stroke" />
+<rect x="115.5" y="1.5" width="19" height="13" rx="2.5" fill="url(#cbuttons-g1)" stroke="#ff2cff" class="glow-stroke" />
+<path d="M120 9L125 4L130 9ZM120 10h10v2h-10z" fill="#2a8cff" class="ink" />
+<rect x="115.5" y="17.5" width="19" height="13" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="1" filter="url(#cbuttons-glow)" class="glow-stroke" />
+<rect x="115.5" y="17.5" width="19" height="13" rx="2.5" fill="url(#cbuttons-g2)" stroke="#ffb0ff" class="glow-light-stroke" />
+</g></g>
+<!-- main normal button open-file pressed; main bar button open-file pressed; library normal button open-file pressed -->
+<g clip-path="url(#controls-transport-c11)"><g transform="translate(-114 4)"><rect x="0" y="0" width="136" height="36" fill="#000000" />
+<rect x="93.5" y="1.5" width="19" height="15" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="0.85" filter="url(#cbuttons-glow)" class="glow-stroke" />
+<rect x="93.5" y="1.5" width="19" height="15" rx="2.5" fill="url(#cbuttons-g1)" stroke="#ff2cff" class="glow-stroke" />
+<rect x="93.5" y="19.5" width="19" height="15" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="1" filter="url(#cbuttons-glow)" class="glow-stroke" />
+<rect x="93.5" y="19.5" width="19" height="15" rx="2.5" fill="url(#cbuttons-g2)" stroke="#ffb0ff" class="glow-light-stroke" />
+<rect x="115.5" y="1.5" width="19" height="13" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="0.85" filter="url(#cbuttons-glow)" class="glow-stroke" />
+<rect x="115.5" y="1.5" width="19" height="13" rx="2.5" fill="url(#cbuttons-g1)" stroke="#ff2cff" class="glow-stroke" />
+<rect x="115.5" y="17.5" width="19" height="13" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="1" filter="url(#cbuttons-glow)" class="glow-stroke" />
+<rect x="115.5" y="17.5" width="19" height="13" rx="2.5" fill="url(#cbuttons-g2)" stroke="#ffb0ff" class="glow-light-stroke" />
+<path d="M120 25L125 20L130 25ZM120 26h10v2h-10z" fill="#a8d4ff" class="ink-light" />
+</g></g>
+</svg>

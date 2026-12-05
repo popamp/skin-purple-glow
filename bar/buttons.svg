@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="280" height="12" viewBox="0 0 280 12">
+<defs>
+<filter id="barcontrols-glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="1" /></filter>
+
+<linearGradient id="barcontrols-g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#24032c" class="glow-deep-stop" /><stop offset="1" stop-color="#06010a" /></linearGradient>
+
+<linearGradient id="barcontrols-g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5c0a68" class="glow-dim-stop" /><stop offset="1" stop-color="#24032c" class="glow-deep-stop" /></linearGradient>
+
+<clipPath id="bar-buttons-c0"><rect x="0" y="0" width="12" height="12" /></clipPath>
+<clipPath id="bar-buttons-c1"><rect x="14" y="0" width="12" height="12" /></clipPath>
+<clipPath id="bar-buttons-c2"><rect x="28" y="0" width="12" height="12" /></clipPath>
+<clipPath id="bar-buttons-c3"><rect x="42" y="0" width="12" height="12" /></clipPath>
+</defs>
+<!-- main bar button main normal -->
+<g clip-path="url(#bar-buttons-c0)"><g transform="translate(0 0)"><rect x="0" y="0" width="108" height="92" fill="#000000" />
+<rect x="1.5" y="1.5" width="9" height="9" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="0.85" filter="url(#barcontrols-glow)" class="glow-stroke" />
+<rect x="1.5" y="1.5" width="9" height="9" rx="2.5" fill="url(#barcontrols-g1)" stroke="#ff2cff" class="glow-stroke" />
+<path d="M2 3h8v1h-8zM2 5h8v1h-8zM2 7h8v1h-8z" fill="#2a8cff" class="ink" />
+<rect x="1.5" y="13.5" width="9" height="9" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="1" filter="url(#barcontrols-glow)" class="glow-stroke" />
+<rect x="1.5" y="13.5" width="9" height="9" rx="2.5" fill="url(#barcontrols-g2)" stroke="#ffb0ff" class="glow-light-stroke" />
+<rect x="13.5" y="1.5" width="9" height="9" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="0.85" filter="url(#barcontrols-glow)" class="glow-stroke" />
+<rect x="13.5" y="1.5" width="9" height="9" rx="2.5" fill="url(#barcontrols-g1)" stroke="#ff2cff" class="glow-stroke" />
+<rect x="13.5" y="13.5" width="9" height="9" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="1" filter="url(#barcontrols-glow)" class="glow-stroke" />
+<rect x="13.5" y="13.5" width="9" height="9" rx="2.5" fill="url(#barcontrols-g2)" stroke="#ffb0ff" class="glow-light-stroke" />
+<rect x="25.5" y="1.5" width="44" height="13" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="0.85" filter="url(#barcontrols-glow)" class="glow-stroke" />
+<rect x="25.5" y="17.5" width="44" height="13" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="1" filter="url(#barcontrols-glow)" class="glow-stroke" />
+</g></g>
+<!-- main bar button exit normal -->
+<g clip-path="url(#bar-buttons-c1)"><g transform="translate(2 0)"><rect x="0" y="0" width="108" height="92" fill="#000000" />
+<rect x="1.5" y="1.5" width="9" height="9" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="0.85" filter="url(#barcontrols-glow)" class="glow-stroke" />
+<rect x="1.5" y="1.5" width="9" height="9" rx="2.5" fill="url(#barcontrols-g1)" stroke="#ff2cff" class="glow-stroke" />
+<rect x="1.5" y="13.5" width="9" height="9" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="1" filter="url(#barcontrols-glow)" class="glow-stroke" />
+<rect x="1.5" y="13.5" width="9" height="9" rx="2.5" fill="url(#barcontrols-g2)" stroke="#ffb0ff" class="glow-light-stroke" />
+<rect x="13.5" y="1.5" width="9" height="9" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="0.85" filter="url(#barcontrols-glow)" class="glow-stroke" />
+<rect x="13.5" y="1.5" width="9" height="9" rx="2.5" fill="url(#barcontrols-g1)" stroke="#ff2cff" class="glow-stroke" />
+<path d="M14.5 2.5L21.5 9.5M21.5 2.5L14.5 9.5" fill="none" stroke="#2a8cff" stroke-width="1" class="ink-stroke" />
+<rect x="13.5" y="13.5" width="9" height="9" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="1" filter="url(#barcontrols-glow)" class="glow-stroke" />
+<rect x="13.5" y="13.5" width="9" height="9" rx="2.5" fill="url(#barcontrols-g2)" stroke="#ffb0ff" class="glow-light-stroke" />
+<rect x="25.5" y="1.5" width="44" height="13" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="0.85" filter="url(#barcontrols-glow)" class="glow-stroke" />
+<rect x="25.5" y="1.5" width="44" height="13" rx="2.5" fill="url(#barcontrols-g1)" stroke="#ff2cff" class="glow-stroke" />
+<rect x="25.5" y="17.5" width="44" height="13" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="1" filter="url(#barcontrols-glow)" class="glow-stroke" />
+</g></g>
+<!-- main bar button main pressed -->
+<g clip-path="url(#bar-buttons-c2)"><g transform="translate(28 -12)"><rect x="0" y="0" width="108" height="92" fill="#000000" />
+<rect x="1.5" y="1.5" width="9" height="9" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="0.85" filter="url(#barcontrols-glow)" class="glow-stroke" />
+<rect x="1.5" y="1.5" width="9" height="9" rx="2.5" fill="url(#barcontrols-g1)" stroke="#ff2cff" class="glow-stroke" />
+<rect x="1.5" y="13.5" width="9" height="9" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="1" filter="url(#barcontrols-glow)" class="glow-stroke" />
+<rect x="1.5" y="13.5" width="9" height="9" rx="2.5" fill="url(#barcontrols-g2)" stroke="#ffb0ff" class="glow-light-stroke" />
+<path d="M2 15h8v1h-8zM2 17h8v1h-8zM2 19h8v1h-8z" fill="#a8d4ff" class="ink-light" />
+<rect x="13.5" y="1.5" width="9" height="9" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="0.85" filter="url(#barcontrols-glow)" class="glow-stroke" />
+<rect x="13.5" y="1.5" width="9" height="9" rx="2.5" fill="url(#barcontrols-g1)" stroke="#ff2cff" class="glow-stroke" />
+<rect x="13.5" y="13.5" width="9" height="9" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="1" filter="url(#barcontrols-glow)" class="glow-stroke" />
+<rect x="13.5" y="13.5" width="9" height="9" rx="2.5" fill="url(#barcontrols-g2)" stroke="#ffb0ff" class="glow-light-stroke" />
+<rect x="25.5" y="1.5" width="44" height="13" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="0.85" filter="url(#barcontrols-glow)" class="glow-stroke" />
+<rect x="25.5" y="17.5" width="44" height="13" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="1" filter="url(#barcontrols-glow)" class="glow-stroke" />
+<rect x="25.5" y="33.5" width="44" height="13" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="0.85" filter="url(#barcontrols-glow)" class="glow-stroke" />
+</g></g>
+<!-- main bar button exit pressed -->
+<g clip-path="url(#bar-buttons-c3)"><g transform="translate(30 -12)"><rect x="0" y="0" width="108" height="92" fill="#000000" />
+<rect x="1.5" y="1.5" width="9" height="9" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="0.85" filter="url(#barcontrols-glow)" class="glow-stroke" />
+<rect x="1.5" y="1.5" width="9" height="9" rx="2.5" fill="url(#barcontrols-g1)" stroke="#ff2cff" class="glow-stroke" />
+<rect x="1.5" y="13.5" width="9" height="9" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="1" filter="url(#barcontrols-glow)" class="glow-stroke" />
+<rect x="1.5" y="13.5" width="9" height="9" rx="2.5" fill="url(#barcontrols-g2)" stroke="#ffb0ff" class="glow-light-stroke" />
+<rect x="13.5" y="1.5" width="9" height="9" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="0.85" filter="url(#barcontrols-glow)" class="glow-stroke" />
+<rect x="13.5" y="1.5" width="9" height="9" rx="2.5" fill="url(#barcontrols-g1)" stroke="#ff2cff" class="glow-stroke" />
+<rect x="13.5" y="13.5" width="9" height="9" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="1" filter="url(#barcontrols-glow)" class="glow-stroke" />
+<rect x="13.5" y="13.5" width="9" height="9" rx="2.5" fill="url(#barcontrols-g2)" stroke="#ffb0ff" class="glow-light-stroke" />
+<path d="M14.5 14.5L21.5 21.5M21.5 14.5L14.5 21.5" fill="none" stroke="#a8d4ff" stroke-width="1" class="ink-light-stroke" />
+<rect x="25.5" y="1.5" width="44" height="13" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="0.85" filter="url(#barcontrols-glow)" class="glow-stroke" />
+<rect x="25.5" y="1.5" width="44" height="13" rx="2.5" fill="url(#barcontrols-g1)" stroke="#ff2cff" class="glow-stroke" />
+<rect x="25.5" y="17.5" width="44" height="13" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="1" filter="url(#barcontrols-glow)" class="glow-stroke" />
+<rect x="25.5" y="17.5" width="44" height="13" rx="2.5" fill="url(#barcontrols-g2)" stroke="#ffb0ff" class="glow-light-stroke" />
+<rect x="25.5" y="33.5" width="44" height="13" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="0.85" filter="url(#barcontrols-glow)" class="glow-stroke" />
+</g></g>
+</svg>

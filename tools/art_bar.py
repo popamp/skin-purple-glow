@@ -2,10 +2,11 @@
 controls of an even height.
 
 The bar is 22 high, so only what is an even number of pixels high sits in its middle. The transport, Open, EQ
-and PL buttons are the main window's own sprites; Main Menu and Close, Shuffle and Repeat and the volume are
-drawn here again from the same parts, a pixel taller or shorter. windows.py lays them out.
+and PL buttons are the main window's sprites; Main Menu and Close, Shuffle and Repeat, the volume and the
+balance are drawn here, at the bar's even heights, and the main window takes them from here as well.
+windows.py lays them out.
 """
-from art_main import FRAMES, STATES, track
+from art_main import STATES, track
 from parts import groove, lettered_button, thumb, title_button, well
 
 BAR_H = 22
@@ -52,12 +53,15 @@ def right(p):
 
 
 # controls.svg: Main Menu and Close, normal over pressed; Shuffle and Repeat in their four states; the volume
+# and the balance tracks (one frame each: the groove is the same at every level) and their thumb. The main window
+# takes Shuffle, Repeat, the volume and the balance from here too.
 BOX = 12
 TOGGLE_H, SHUFFLE, REPEAT = 16, (2 * BOX, 47), (2 * BOX + 47, 28)
-VOLUME_W, VOLUME_H = 68, 14
+VOLUME_W, BALANCE_W, VOLUME_H = 68, 38, 14
 VOLUME_TOP = len(STATES) * TOGGLE_H
-VOLUME_THUMB = (VOLUME_TOP + FRAMES * VOLUME_H, 14, 12)  # its row, width and height: normal at 15, pressed at 0
-CONTROLS_W = REPEAT[0] + REPEAT[1]
+BALANCE_X = VOLUME_W + 2
+VOLUME_THUMB = (VOLUME_TOP + VOLUME_H + 2, 14, 12)  # its row, width and height: normal at 15, pressed at 0
+CONTROLS_W = max(REPEAT[0] + REPEAT[1], BALANCE_X + BALANCE_W)
 
 
 def controls(p):
@@ -68,11 +72,12 @@ def controls(p):
     for row, (on, pressed) in enumerate(STATES):
         for (x, w), word in ((SHUFFLE, "SHUFFLE"), (REPEAT, "REP")):
             lettered_button(p, x, TOGGLE_H * row, w, TOGGLE_H, word, pressed, on)
-    for k in range(FRAMES):
-        track(p, 0, VOLUME_TOP + VOLUME_H * k, VOLUME_W, h=VOLUME_H)
+    track(p, 0, VOLUME_TOP, VOLUME_W, h=VOLUME_H)
+    track(p, BALANCE_X, VOLUME_TOP, BALANCE_W, h=VOLUME_H)
     y, w, h = VOLUME_THUMB
-    thumb(p, 15, y, w, h, left=True)
-    thumb(p, 0, y, w, h, True, left=True)
+    for x in (0, BALANCE_X):  # each slider's own: normal, then pressed left of it
+        thumb(p, x + 15, y, w, h, left=True)
+        thumb(p, x, y, w, h, True, left=True)
 
 
 PICTURES = {"left": (BAR_LEFT, BAR_H, left), "mid": (8, BAR_H, mid), "right": (BAR_RIGHT, BAR_H, right),

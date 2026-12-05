@@ -1,27 +1,29 @@
-"""The windows skin.toml lays out itself: the main window's bar view and the media library."""
-from art_bar import (BAR_H, BAR_LEFT, BAR_MIN, BAR_RIGHT, BOX, CLOCK, DISPLAY_X, REPEAT, SHUFFLE, THUMB_TOP, TOGGLE_H, VOLUME_H,
-                     VOLUME_THUMB, VOLUME_TOP, VOLUME_W)
-from art_main import STATES
+"""The windows of Purple Glow: the classic ones from classic14.py on the shared title bar, the main window's bar
+view and the media library.
+
+The main window takes Shuffle, Repeat, the volume and the balance from the bar's controls, at the bar's even
+heights, so each is drawn once."""
+from art_bar import (BALANCE_W, BALANCE_X, BAR_H, BAR_LEFT, BAR_MIN, BAR_RIGHT, BOX, CLOCK, DISPLAY_X, REPEAT, SHUFFLE,
+                     THUMB_TOP, TOGGLE_H, VOLUME_H, VOLUME_THUMB, VOLUME_TOP, VOLUME_W)
+from art_main import CLUTTER_H, DISPLAY, MAIN_H, MONO_STEREO, MONO_STEREO_TOP, MONOSTER, STATES
+from classic14 import Classic, Look, toml
+from classic14 import element as window_element
 from kit import sheet_file
-from art_pl import PLATE_W
+from parts import CELL_H, EDGE, text_width
 import art_ml as ml
+from art_pl import PLATE_W
 
-
-def toml(v):
-    if isinstance(v, bool):
-        return "true" if v else "false"
-    if isinstance(v, dict):
-        return "{ " + ", ".join(f"{k} = {toml(x)}" for k, x in v.items()) + " }"
-    if isinstance(v, (list, tuple)):
-        return "[" + ", ".join(toml(x) for x in v) + "]"
-    return f'"{v}"' if isinstance(v, str) else str(v)
+# The title bar's pieces on the titlebar sheet and the windows' name plates (see classic14.Look)
+LOOK = Look(sheet=sheet_file, left=3, right=2, plain=30, fill=30, menu_gap=3, min_gap=3, edge=EDGE, pl_ground=28,
+            taller=MAIN_H - 116,
+            plates={"main": (148, 36), "eq": (108, 50), "playlist": (52, 46)})
 
 
 def element(kind, place, view="bar", **keys):
     """One element as TOML; a place with a text in it is `edges`, else `rect`."""
     where = "edges" if any(isinstance(v, str) for v in place) else "rect"
-    return ["", f"[[window.{view}.element]]", f'type = "{kind}"', f"{where} = {toml(list(place))}",
-            *(f"{k} = {toml(v)}" for k, v in keys.items())]  # fmt: skip
+    table = view if "." in view else f"window.{view}.element"
+    return ["", f"[[{table}]]", f'type = "{kind}"', f"{where} = {toml(list(place))}", *(f"{k} = {toml(v)}" for k, v in keys.items())]
 
 
 def area(sheet, x, y, w, h):
@@ -56,7 +58,7 @@ def middle(h):
 
 def bar_window():
     b, mid = BOX, middle(BOX)
-    e = ["", "[[window]]", 'key = "main"', "", "[window.bar]", 'edge = "bottom"', f"size = [{BAR_MIN}, {BAR_H}]"]
+    e = ["", "[window.bar]", 'edge = "bottom"', f"size = [{BAR_MIN}, {BAR_H}]"]
     e += element("image", (0, 0, BAR_LEFT, BAR_H), normal="bar/left.svg")
     e += element("image", (BAR_LEFT, 0, end(0), BAR_H), normal="bar/mid.svg", fill="tile")
     e += element("image", (end(0), 0, "end", BAR_H), normal="bar/right.svg")
@@ -100,35 +102,28 @@ def bar_window():
     return e
 
 
-def library_window():
-    """The media library in the playlist's frame, with its own name on the title, the display with the
-    visualizer under the title and the transport under the list."""
+def library_window(classic):
+    """The media library on the shared title bar, in the playlist's frame: the display with the visualizer under
+    the title and the transport under the list."""
     pl = lambda x, y, w, h: area("pledit", x, y, w, h)
-    focus = lambda x: {"normal": pl(x, 0, 25, 20), "inactive": pl(x, 21, 25, 20)}
-    v, w = "normal", PLATE_W
-    e = ["", "[[window]]", 'key = "library"', 'placement = "docked"', 'empty_press = "nothing"', "wheel_scrolls_list = true",
-         "", "[window.normal]", "size = [400, 232]", "resize_step = [25, 29]", 'cursor = "pnormal"']  # fmt: skip
-    e += element("image", (0, 0, 25, 20), v, **focus(0))
-    e += element("image", (25, 0, "end-25", 20), v, **focus(127), fill="tile")
-    right = lambda y: {"file": "ml/title-right.svg", "area": [0, y, 25, 20]}
-    e += element("image", ("end-25", 0, "end", 20), v, normal=right(0), inactive=right(21))
-    title = {"file": "ml/title.svg"}
-    e += element("image", (f"center-{w // 2}", 0, f"center+{w - w // 2}", 20), v,
-                 normal=title | {"area": [0, 0, w, 20]}, inactive=title | {"area": [0, 21, w, 20]})  # fmt: skip
+    v = "normal"
+    name = lambda y: {"file": "ml/title.svg", "area": [0, y, PLATE_W, 14]}
+    e = ["", "[[window]]", 'id = "library"', 'placement = "docked"', 'empty_press = "nothing"', "wheel_scrolls_list = true",
+         "", "[window.normal]", "size = [400, 232]", "resize_step = [25, 29]", 'cursor = "pnormal"', 'title_bar = "title"',
+         f"title_letters = {toml({'normal': name(0), 'inactive': name(21)})}"]  # fmt: skip
     e += three("strip", ml.STRIP_TOP, ml.LIST_TOP, ml.STRIP_LEFT, ml.STRIP_RIGHT, v)
     e += element("image", (0, ml.LIST_TOP, 12, "end-38"), v, normal=pl(0, 42, 12, 29), fill="tile")
     e += element("image", ("end-20", ml.LIST_TOP, "end", "end-38"), v, normal=pl(31, 42, 20, 29), fill="tile")
     e += three("bottom", "end-38", "end", ml.BOTTOM_LEFT, ml.BOTTOM_RIGHT, v)
-    e += element("drag", (0, 0, "end-22", ml.STRIP_TOP + ml.DISPLAY_TOP), v, double="toggle-library-maximize", cursor="ptbar")
-    e += element("button", ("end-20", 3, "end-11", 12), v, pressed={"file": "ml/title-right.svg", "area": [0, 42, 9, 9]},
-                 click="toggle-library-maximize", tip="Maximize")  # fmt: skip
-    e += element("button", ("end-11", 3, "end-2", 12), v, pressed=pl(52, 42, 9, 9), click="toggle-library-window",
-                 cursor="pclose", tip="Close")  # fmt: skip
+    e += element("drag", (0, 0, "end", ml.STRIP_TOP + ml.DISPLAY_TOP), v, double="toggle-library-maximize", cursor="ptbar")
     e += display_controls(v)
     thumb = {"normal": pl(52, 53, 8, 18), "pressed": pl(61, 53, 8, 18)}
     e += element("library", (12, ml.LIST_TOP, "end-7", "end-38"), v, menu="library", thumb=thumb)
     e += bottom_controls(v)
     e += element("resize", ("end-20", "end-20", "end", "end"), v, cursor="psize")
+    maximize = {"normal": {"file": "ml/title-right.svg", "area": [5, 3, 9, 9]}, "pressed": {"file": "ml/title-right.svg", "area": [0, 42, 9, 9]}}
+    e += classic.bar_button(maximize, 12, gap=classic.gap(), click="toggle-library-maximize", tip="Maximize")
+    e += classic.close("toggle-library-window", "pclose")
     return e
 
 
@@ -200,14 +195,69 @@ def bottom_controls(v):
     return e
 
 
-def volume(at, view="bar"):
-    """The bar's volume slider with its left top corner at `at`, counted from the window's end."""
+def slider(value, at, view, x0, w):
+    """The volume or the balance, with its left top corner at `at`: a number, or counted from the window's end."""
     x, y = at
-    right = f"end-{int(x[4:]) - VOLUME_W}"
-    bottom = f"end-{int(y[4:]) - VOLUME_H}" if isinstance(y, str) else y + VOLUME_H
-    track = {"file": sheet_file(CONTROLS), "first": [0, VOLUME_TOP, VOLUME_W, VOLUME_H], "step": [0, VOLUME_H], "count": 28}
+    if isinstance(x, str):
+        place = (x, y, f"end-{int(x[4:]) - w}", f"end-{int(y[4:]) - VOLUME_H}" if isinstance(y, str) else y + VOLUME_H)
+    else:
+        place = (x, y, w, VOLUME_H)
+    track = {"file": sheet_file(CONTROLS), "first": [x0, VOLUME_TOP, w, VOLUME_H], "step": [0, 0], "count": 1}
     ty, tw, th = VOLUME_THUMB
-    thumb = {"normal": area(CONTROLS, 15, ty, tw, th), "pressed": area(CONTROLS, 0, ty, tw, th)}
+    thumb = {"normal": area(CONTROLS, x0 + 15, ty, tw, th), "pressed": area(CONTROLS, x0, ty, tw, th)}
     thumb = {k: v | {"offset": [0, (VOLUME_H - th) // 2]} for k, v in thumb.items()}
-    return element("slider", (x, y, right, bottom), view, value="volume", track=track, thumb=thumb, thumb_len=tw, reset=200,
-                   wheel_step=8, cursor="volbal", tip="Volume")  # fmt: skip
+    more = {"reset": 200, "wheel_step": 8, "tip": "Volume"} if value == "volume" else {"detent": 16, "tip": "Balance"}
+    return element("slider", place, view, value=value, track=track, thumb=thumb, thumb_len=tw, cursor="volbal", **more)
+
+
+def volume(at, view="bar"):
+    return slider("volume", at, view, 0, VOLUME_W)
+
+
+class Glow(Classic):
+    """The classic windows, with the main window's Shuffle, Repeat, volume and balance from the bar's controls,
+    and the clutterbar and MONO and STEREO in their wells, as Popamp Default has them."""
+
+    def clutter_bar(self, v, at=22, h=43):
+        return super().clutter_bar(v, DISPLAY[1] + 1, CLUTTER_H)  # inside the display's well
+
+    def mono_stereo(self, v, gap=4):
+        """MONO and STEREO, `gap` apart in the middle of their well, each lit while the track is."""
+        words = [(word, text_width(word)) for word in ("MONO", "STEREO")]
+        wx, wy, ww, wh = MONOSTER
+        x, y, h = wx + 1 + (ww - 2 - sum(w for _, w in words) - gap) // 2, wy + 1, wh - 2  # inside the well's rim
+        sy = MONO_STEREO_TOP - (h - CELL_H) // 2  # the sheet's row at the well's inner top, the words in its middle
+        e = []
+        for word, w in words:
+            sx = MONO_STEREO[word]
+            look = {"normal": self.area("monoster", sx, 12 + sy, w, h), "on": self.area("monoster", sx, sy, w, h)}
+            e += window_element("image", (x, y, w, h), v, **look, lit=word.lower())
+            x += w + gap
+        return e
+
+    def toggles(self, v, shuffle, repeat, eq, pl):
+        """Shuffle and Repeat side by side from `shuffle`, as in the bar; EQ and PL as in the classic window."""
+        rows = [TOGGLE_H * i for i in range(len(STATES))]
+        x, y = shuffle
+        e = []
+        for (cx, w), flag, command in ((SHUFFLE, "shuffle", "toggle-shuffle"), (REPEAT, "repeat", "toggle-repeat")):
+            looks = {k: area(CONTROLS, cx, ry, w, TOGGLE_H) for k, ry in zip(("normal", "pressed", "on", "on_pressed"), rows)}
+            e += element("toggle", (x, y, w, TOGGLE_H), v, **looks, flag=flag, click=command, menu=flag)
+            x += w
+        for at, sx, flag, command in ((eq, 0, "eq-window", "toggle-eq-window"), (pl, 23, "playlist-window", "toggle-playlist-window")):
+            states = ((sx, 61), (sx + 46, 61), (sx, 73), (sx + 46, 73))
+            e += element("toggle", (*at, 23, 12), v, **self.toggle("shufrep", states, 23, 12), flag=flag, click=command)
+        return e
+
+    def volume(self, v, at, **more):
+        return slider("volume", at, v, 0, VOLUME_W)
+
+    def balance(self, v, at):
+        return slider("balance", at, v, BALANCE_X, BALANCE_W)
+
+
+def windows():
+    """Every window, its bars and its shade bars."""
+    classic = Glow(LOOK)
+    return [*classic.title_bar(), *classic.shade_bars(), *classic.main_window(bar_window()), *classic.eq_window(),
+            *classic.playlist_window(), *library_window(classic), *classic.plugin_window()]

@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="280" height="26" viewBox="0 0 280 26">
+<defs>
+<linearGradient id="eqmain-g0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#24032c" class="glow-deep-stop" /><stop offset="1" stop-color="#06010a" /></linearGradient>
+
+<linearGradient id="eqmain-g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5c0a68" class="glow-dim-stop" /><stop offset="1" stop-color="#24032c" class="glow-deep-stop" /></linearGradient>
+
+<filter id="eqmain-glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="1" /></filter>
+
+<clipPath id="controls-eq-buttons-c0"><rect x="0" y="0" width="44" height="12" /></clipPath>
+<clipPath id="controls-eq-buttons-c1"><rect x="46" y="0" width="44" height="12" /></clipPath>
+<clipPath id="controls-eq-buttons-c2"><rect x="92" y="0" width="32" height="12" /></clipPath>
+<clipPath id="controls-eq-buttons-c3"><rect x="126" y="0" width="32" height="12" /></clipPath>
+<clipPath id="controls-eq-buttons-c4"><rect x="160" y="0" width="32" height="12" /></clipPath>
+<clipPath id="controls-eq-buttons-c5"><rect x="194" y="0" width="32" height="12" /></clipPath>
+<clipPath id="controls-eq-buttons-c6"><rect x="228" y="0" width="26" height="12" /></clipPath>
+<clipPath id="controls-eq-buttons-c7"><rect x="0" y="14" width="26" height="12" /></clipPath>
+<clipPath id="controls-eq-buttons-c8"><rect x="28" y="14" width="26" height="12" /></clipPath>
+<clipPath id="controls-eq-buttons-c9"><rect x="56" y="14" width="26" height="12" /></clipPath>
+</defs>
+<!-- equalizer normal button eq-presets normal -->
+<g clip-path="url(#controls-eq-buttons-c0)"><g transform="translate(-224 -164)"><rect x="0" y="0" width="275" height="315" fill="#000000" />
+<rect x="0" y="149" width="275" height="14" fill="#0e0a13" />
+<rect x="225.5" y="165.5" width="41" height="9" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="0.85" filter="url(#eqmain-glow)" class="glow-stroke" />
+<rect x="225.5" y="165.5" width="41" height="9" rx="2.5" fill="url(#eqmain-g0)" stroke="#ff2cff" class="glow-stroke" />
+<path d="M229 167H232V168H233V169H232V170H230V172H229zM230 168V169H232V168zM234 167H237V168H238V169H237V171H238V172H237V171H236V170H235V172H234zM235 168V169H237V168zM239 167H243V168H240V169H242V170H240V171H243V172H239zM244 168H245V169H247V170H248V171H247V172H244V171H247V170H245V169H244zM245 167H248V168H245zM249 167H253V168H250V169H252V170H250V171H253V172H249zM254 167H257V168H256V172H255V168H254zM259 168H260V169H262V170H263V171H262V172H259V171H262V170H260V169H259zM260 167H263V168H260z" fill="#2a8cff" class="ink" />
+<rect x="225.5" y="177.5" width="41" height="9" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="1" filter="url(#eqmain-glow)" class="glow-stroke" />
+<rect x="225.5" y="177.5" width="41" height="9" rx="2.5" fill="url(#eqmain-g1)" stroke="#ffb0ff" class="glow-light-stroke" />
+</g></g>
+<!-- equalizer normal button eq-presets pressed -->
+<g clip-path="url(#controls-eq-buttons-c1)"><g transform="translate(-178 -176)"><rect x="0" y="0" width="275" height="315" fill="#000000" />
+<rect x="225.5" y="165.5" width="41" height="9" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="0.85" filter="url(#eqmain-glow)" class="glow-stroke" />
+<rect x="225.5" y="165.5" width="41" height="9" rx="2.5" fill="url(#eqmain-g0)" stroke="#ff2cff" class="glow-stroke" />
+<rect x="225.5" y="177.5" width="41" height="9" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="1" filter="url(#eqmain-glow)" class="glow-stroke" />
+<rect x="225.5" y="177.5" width="41" height="9" rx="2.5" fill="url(#eqmain-g1)" stroke="#ffb0ff" class="glow-light-stroke" />
+<path d="M229 179H232V180H233V181H232V182H230V184H229zM230 180V181H232V180zM234 179H237V180H238V181H237V183H238V184H237V183H236V182H235V184H234zM235 180V181H237V180zM239 179H243V180H240V181H242V182H240V183H243V184H239zM244 180H245V181H247V182H248V183H247V184H244V183H247V182H245V181H244zM245 179H248V180H245zM249 179H253V180H250V181H252V182H250V183H253V184H249zM254 179H257V180H256V184H255V180H254zM259 180H260V181H262V182H263V183H262V184H259V183H262V182H260V181H259zM260 179H263V180H260z" fill="#a8d4ff" class="ink-light" />
+</g></g>
+<!-- equalizer normal toggle eq-autoload toggle-eq-autoload normal -->
+<g clip-path="url(#controls-eq-buttons-c2)"><g transform="translate(56 -119)"><rect x="0" y="0" width="275" height="315" fill="#000000" />
+<rect x="11.5" y="120.5" width="23" height="9" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="0.85" filter="url(#eqmain-glow)" class="glow-stroke" />
+<rect x="11.5" y="120.5" width="23" height="9" rx="2.5" fill="url(#eqmain-g0)" stroke="#ff2cff" class="glow-stroke" />
+<rect x="70.5" y="120.5" width="23" height="9" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="0.85" filter="url(#eqmain-glow)" class="glow-stroke" />
+<rect x="37.5" y="120.5" width="29" height="9" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="0.85" filter="url(#eqmain-glow)" class="glow-stroke" />
+<rect x="37.5" y="120.5" width="29" height="9" rx="2.5" fill="url(#eqmain-g0)" stroke="#ff2cff" class="glow-stroke" />
+<rect x="40" y="124" width="2" height="2" fill="#5c0a68" class="glow-dim" />
+<path d="M46 123H47V124H49V123H50V127H49V125H47V127H46zM47 122H49V123H47zM51 122H52V126H54V127H52V126H51zM54 122H55V126H54zM56 122H59V123H58V127H57V123H56zM61 123H62V126H64V127H62V126H61zM62 122H64V123H65V126H64V123H62z" fill="#14427e" class="ink-dim" />
+</g></g>
+<!-- equalizer normal toggle eq-autoload toggle-eq-autoload on -->
+<g clip-path="url(#controls-eq-buttons-c3)"><g transform="translate(31 -119)"><rect x="0" y="0" width="275" height="315" fill="#000000" />
+<rect x="129.5" y="120.5" width="23" height="9" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="1" filter="url(#eqmain-glow)" class="glow-stroke" />
+<rect x="70.5" y="120.5" width="23" height="9" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="0.85" filter="url(#eqmain-glow)" class="glow-stroke" />
+<rect x="70.5" y="120.5" width="23" height="9" rx="2.5" fill="url(#eqmain-g0)" stroke="#ff2cff" class="glow-stroke" />
+<rect x="96.5" y="120.5" width="29" height="9" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="0.85" filter="url(#eqmain-glow)" class="glow-stroke" />
+<rect x="96.5" y="120.5" width="29" height="9" rx="2.5" fill="url(#eqmain-g0)" stroke="#ff2cff" class="glow-stroke" />
+<rect x="99" y="124" width="2" height="2" fill="#ffb0ff" class="glow-light" />
+<path d="M105 123H106V124H108V123H109V127H108V125H106V127H105zM106 122H108V123H106zM110 122H111V126H113V127H111V126H110zM113 122H114V126H113zM115 122H118V123H117V127H116V123H115zM120 123H121V126H123V127H121V126H120zM121 122H123V123H124V126H123V123H121z" fill="#2a8cff" class="ink" />
+</g></g>
+<!-- equalizer normal toggle eq-autoload toggle-eq-autoload pressed -->
+<g clip-path="url(#controls-eq-buttons-c4)"><g transform="translate(6 -119)"><rect x="0" y="0" width="275" height="315" fill="#000000" />
+<rect x="129.5" y="120.5" width="23" height="9" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="1" filter="url(#eqmain-glow)" class="glow-stroke" />
+<rect x="129.5" y="120.5" width="23" height="9" rx="2.5" fill="url(#eqmain-g1)" stroke="#ffb0ff" class="glow-light-stroke" />
+<rect x="188.5" y="120.5" width="23" height="9" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="1" filter="url(#eqmain-glow)" class="glow-stroke" />
+<rect x="155.5" y="120.5" width="29" height="9" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="1" filter="url(#eqmain-glow)" class="glow-stroke" />
+<rect x="155.5" y="120.5" width="29" height="9" rx="2.5" fill="url(#eqmain-g1)" stroke="#ffb0ff" class="glow-light-stroke" />
+<rect x="158" y="124" width="2" height="2" fill="#5c0a68" class="glow-dim" />
+<path d="M164 123H165V124H167V123H168V127H167V125H165V127H164zM165 122H167V123H165zM169 122H170V126H172V127H170V126H169zM172 122H173V126H172zM174 122H177V123H176V127H175V123H174zM179 123H180V126H182V127H180V126H179zM180 122H182V123H183V126H182V123H180z" fill="#14427e" class="ink-dim" />
+</g></g>
+<!-- equalizer normal toggle eq-autoload toggle-eq-autoload on_pressed -->
+<g clip-path="url(#controls-eq-buttons-c5)"><g transform="translate(-19 -119)"><rect x="0" y="0" width="275" height="315" fill="#000000" />
+<rect x="188.5" y="120.5" width="23" height="9" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="1" filter="url(#eqmain-glow)" class="glow-stroke" />
+<rect x="188.5" y="120.5" width="23" height="9" rx="2.5" fill="url(#eqmain-g1)" stroke="#ffb0ff" class="glow-light-stroke" />
+<rect x="214.5" y="120.5" width="29" height="9" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="1" filter="url(#eqmain-glow)" class="glow-stroke" />
+<rect x="214.5" y="120.5" width="29" height="9" rx="2.5" fill="url(#eqmain-g1)" stroke="#ffb0ff" class="glow-light-stroke" />
+<rect x="217" y="124" width="2" height="2" fill="#ffb0ff" class="glow-light" />
+<path d="M223 123H224V124H226V123H227V127H226V125H224V127H223zM224 122H226V123H224zM228 122H229V126H231V127H229V126H228zM231 122H232V126H231zM233 122H236V123H235V127H234V123H233zM238 123H239V126H241V127H239V126H238zM239 122H241V123H242V126H241V123H239z" fill="#a8d4ff" class="ink-light" />
+</g></g>
+<!-- equalizer normal toggle eq-on toggle-eq normal -->
+<g clip-path="url(#controls-eq-buttons-c6)"><g transform="translate(218 -119)"><rect x="0" y="0" width="275" height="315" fill="#000000" />
+<rect x="0.5" y="116.5" width="8" height="8" rx="1.5" fill="url(#eqmain-g0)" stroke="#ff2cff" class="glow-stroke" />
+<rect x="0.5" y="125.5" width="8" height="8" rx="1.5" fill="url(#eqmain-g1)" stroke="#ffb0ff" class="glow-light-stroke" />
+<rect x="11.5" y="120.5" width="23" height="9" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="0.85" filter="url(#eqmain-glow)" class="glow-stroke" />
+<rect x="11.5" y="120.5" width="23" height="9" rx="2.5" fill="url(#eqmain-g0)" stroke="#ff2cff" class="glow-stroke" />
+<rect x="14" y="124" width="2" height="2" fill="#5c0a68" class="glow-dim" />
+<path d="M22 123H23V126H25V127H23V126H22zM23 122H25V123H26V126H25V123H23zM27 122H28V123H29V124H30V122H31V127H30V125H29V124H28V127H27z" fill="#14427e" class="ink-dim" />
+<rect x="37.5" y="120.5" width="29" height="9" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="0.85" filter="url(#eqmain-glow)" class="glow-stroke" />
+<rect x="37.5" y="120.5" width="29" height="9" rx="2.5" fill="url(#eqmain-g0)" stroke="#ff2cff" class="glow-stroke" />
+</g></g>
+<!-- equalizer normal toggle eq-on toggle-eq on -->
+<g clip-path="url(#controls-eq-buttons-c7)"><g transform="translate(-69 -105)"><rect x="0" y="0" width="275" height="315" fill="#000000" />
+<rect x="70.5" y="120.5" width="23" height="9" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="0.85" filter="url(#eqmain-glow)" class="glow-stroke" />
+<rect x="70.5" y="120.5" width="23" height="9" rx="2.5" fill="url(#eqmain-g0)" stroke="#ff2cff" class="glow-stroke" />
+<rect x="73" y="124" width="2" height="2" fill="#ffb0ff" class="glow-light" />
+<path d="M81 123H82V126H84V127H82V126H81zM82 122H84V123H85V126H84V123H82zM86 122H87V123H88V124H89V122H90V127H89V125H88V124H87V127H86z" fill="#2a8cff" class="ink" />
+<rect x="37.5" y="120.5" width="29" height="9" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="0.85" filter="url(#eqmain-glow)" class="glow-stroke" />
+<rect x="96.5" y="120.5" width="29" height="9" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="0.85" filter="url(#eqmain-glow)" class="glow-stroke" />
+<rect x="96.5" y="120.5" width="29" height="9" rx="2.5" fill="url(#eqmain-g0)" stroke="#ff2cff" class="glow-stroke" />
+</g></g>
+<!-- equalizer normal toggle eq-on toggle-eq pressed -->
+<g clip-path="url(#controls-eq-buttons-c8)"><g transform="translate(-100 -105)"><rect x="0" y="0" width="275" height="315" fill="#000000" />
+<rect x="129.5" y="120.5" width="23" height="9" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="1" filter="url(#eqmain-glow)" class="glow-stroke" />
+<rect x="129.5" y="120.5" width="23" height="9" rx="2.5" fill="url(#eqmain-g1)" stroke="#ffb0ff" class="glow-light-stroke" />
+<rect x="132" y="124" width="2" height="2" fill="#5c0a68" class="glow-dim" />
+<path d="M140 123H141V126H143V127H141V126H140zM141 122H143V123H144V126H143V123H141zM145 122H146V123H147V124H148V122H149V127H148V125H147V124H146V127H145z" fill="#14427e" class="ink-dim" />
+<rect x="155.5" y="120.5" width="29" height="9" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="1" filter="url(#eqmain-glow)" class="glow-stroke" />
+<rect x="155.5" y="120.5" width="29" height="9" rx="2.5" fill="url(#eqmain-g1)" stroke="#ffb0ff" class="glow-light-stroke" />
+<rect x="96.5" y="120.5" width="29" height="9" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="0.85" filter="url(#eqmain-glow)" class="glow-stroke" />
+</g></g>
+<!-- equalizer normal toggle eq-on toggle-eq on_pressed -->
+<g clip-path="url(#controls-eq-buttons-c9)"><g transform="translate(-131 -105)"><rect x="0" y="0" width="275" height="315" fill="#000000" />
+<rect x="188.5" y="120.5" width="23" height="9" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="1" filter="url(#eqmain-glow)" class="glow-stroke" />
+<rect x="188.5" y="120.5" width="23" height="9" rx="2.5" fill="url(#eqmain-g1)" stroke="#ffb0ff" class="glow-light-stroke" />
+<rect x="191" y="124" width="2" height="2" fill="#ffb0ff" class="glow-light" />
+<path d="M199 123H200V126H202V127H200V126H199zM200 122H202V123H203V126H202V123H200zM204 122H205V123H206V124H207V122H208V127H207V125H206V124H205V127H204z" fill="#a8d4ff" class="ink-light" />
+<rect x="155.5" y="120.5" width="29" height="9" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="1" filter="url(#eqmain-glow)" class="glow-stroke" />
+<rect x="214.5" y="120.5" width="29" height="9" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="1" filter="url(#eqmain-glow)" class="glow-stroke" />
+<rect x="214.5" y="120.5" width="29" height="9" rx="2.5" fill="url(#eqmain-g1)" stroke="#ffb0ff" class="glow-light-stroke" />
+</g></g>
+</svg>

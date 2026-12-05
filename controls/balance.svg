@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="280" height="14" viewBox="0 0 280 14">
+<defs>
+<filter id="barcontrols-glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="1" /></filter>
+
+<linearGradient id="barcontrols-g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5c0a68" class="glow-dim-stop" /><stop offset="1" stop-color="#24032c" class="glow-deep-stop" /></linearGradient>
+
+<clipPath id="controls-balance-c0"><rect x="0" y="0" width="38" height="14" /></clipPath>
+<clipPath id="controls-balance-c1"><rect x="40" y="0" width="14" height="12" /></clipPath>
+<clipPath id="controls-balance-c2"><rect x="56" y="0" width="14" height="12" /></clipPath>
+</defs>
+<!-- main normal slider balance track -->
+<g clip-path="url(#controls-balance-c0)"><g transform="translate(-70 -64)"><rect x="0" y="0" width="108" height="92" fill="#000000" />
+<rect x="25.5" y="49.5" width="44" height="13" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="1" filter="url(#barcontrols-glow)" class="glow-stroke" />
+<rect x="25.5" y="49.5" width="44" height="13" rx="2.5" fill="url(#barcontrols-g2)" stroke="#ffb0ff" class="glow-light-stroke" />
+<rect x="72.5" y="49.5" width="25" height="13" rx="2.5" fill="none" stroke="#ff2cff" stroke-width="3" opacity="1" filter="url(#barcontrols-glow)" class="glow-stroke" />
+<rect x="72.5" y="49.5" width="25" height="13" rx="2.5" fill="url(#barcontrols-g2)" stroke="#ffb0ff" class="glow-light-stroke" />
+<rect x="70" y="64" width="38" height="14" fill="#06010a" />
+<rect x="70" y="70" width="38" height="3" fill="#303030" />
+<rect x="70" y="71" width="38" height="1" fill="#5e5e5e" />
+</g></g>
+<!-- main normal slider balance thumb -->
+<g clip-path="url(#controls-balance-c1)"><g transform="translate(-30 -80)"><rect x="0" y="0" width="108" height="92" fill="#000000" />
+<rect x="85" y="80" width="14" height="1" fill="#ff2cff" class="glow" />
+<rect x="85" y="80" width="1" height="12" fill="#ff2cff" class="glow" />
+<rect x="70" y="80" width="14" height="1" fill="#ffb0ff" class="glow-light" />
+<rect x="70" y="80" width="1" height="12" fill="#ffb0ff" class="glow-light" />
+<rect x="71" y="82" width="13" height="10" fill="#303030" />
+<rect x="72" y="83" width="11" height="8" fill="#9a9a9a" />
+<rect x="73" y="87" width="9" height="1" fill="#303030" />
+</g></g>
+<!-- main normal slider balance thumb -->
+<g clip-path="url(#controls-balance-c2)"><g transform="translate(-29 -80)"><rect x="0" y="0" width="108" height="92" fill="#000000" />
+<rect x="85" y="80" width="14" height="1" fill="#ff2cff" class="glow" />
+<rect x="85" y="80" width="1" height="12" fill="#ff2cff" class="glow" />
+<rect x="86" y="82" width="13" height="10" fill="#303030" />
+<rect x="87" y="83" width="11" height="8" fill="#5e5e5e" />
+<rect x="88" y="87" width="9" height="1" fill="#9a9a9a" />
+<rect x="70" y="80" width="14" height="1" fill="#ffb0ff" class="glow-light" />
+<rect x="71" y="82" width="13" height="10" fill="#303030" />
+</g></g>
+</svg>

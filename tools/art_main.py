@@ -1,6 +1,6 @@
 """The main window's sheets."""
 from parts import ink as ink_of
-from parts import (BOX, CELL_H, button, centred, groove, letters, lettered_button, press, rule, thumb, title_button, title_strip,
+from parts import (BOX, EDGE, CELL_H, button, centred, groove, letters, lettered_button, press, rule, thumb, title_button, title_strip,
                    strip_ground, well, window)
 
 NAME = "POPAMP"
@@ -10,9 +10,12 @@ NAME = "POPAMP"
 DISPLAY = (8, 20, 97, 43)  # the clock, the vis and the clutterbar
 MARQUEE = (108, 22, 161, 17)
 KBPS, KHZ = (108, 40, 22, 13), (153, 40, 17, 13)
-MONOSTER = (210, 39, 59, 17)
-LOGO = (249, 90, 17, 16)
-RULES = (68, 85)  # the grooves above and below the position bar
+MONOSTER = (210, 40, 59, 13)  # as high as KBPS's and KHZ's, on their row, as Popamp Default's
+# 4 taller than the classic 116, as Popamp Default: the volume, balance, EQ and PL are the bar's size and reach
+# over row 68, so the groove under them, the position bar, the groove under it, the transport and the logo sit 4 lower
+MAIN_H = 120
+LOGO = (249, 94, 17, 16)
+RULES = (72, 89)  # the grooves above and below the position bar
 COLON = (72, (30, 35))  # the clock's colon: x, rows
 
 
@@ -31,7 +34,7 @@ def logo(p, x, y, w, h):
 
 
 def main(p):
-    window(p, 0, 0, 275, 116)
+    window(p, 0, 0, 275, MAIN_H)
     title_strip(p, 0, 0, 275, NAME, True, ("min", "shade", "close"), menu=True)
     well(p, *DISPLAY)
     x, rows = COLON
@@ -135,10 +138,10 @@ def loose_buttons(p):
     thumb(p, 20, 36, 3, 7)
 
 
-def shade_pos(p, x, y):
+def shade_pos(p, x, y, w=17):
     """The shaded window's little position bar: a grey groove."""
-    p.rect(x, y, 17, 7, "body")
-    groove(p, x, y + 2, 17)
+    p.rect(x, y, w, 7, "body")
+    groove(p, x, y + 2, w)
 
 
 def mini_transport(p, x, y, w, h, eject=True):
@@ -158,7 +161,7 @@ def shade_strip(p, y, focused):
     p.rect(X0 + 144, y + 5, 1, 1, "glow")
     p.rect(X0 + 144, y + 7, 1, 1, "glow")
     mini_transport(p, X0 + SHADE_TRANSPORT[0], y + SHADE_TRANSPORT[1], *SHADE_TRANSPORT[2:])
-    shade_pos(p, X0 + SHADE_POS[0], y + SHADE_POS[1])
+    shade_pos(p, X0 + SHADE_POS[0], y + SHADE_POS[1], SHADE_POS[2] - EDGE)  # the buttons sit EDGE further left
     for x, glyph in ((244, "min"), (254, "unshade"), (264, "close")):
         title_button(p, X0 + x, y + 3, glyph)
 
@@ -168,7 +171,7 @@ def clutter_letter(p, x, y, i, lit):
 
 
 def clutterbar(p):
-    p.rect(304, 0, 8, 43, "lcd")
+    p.rect(304, 0, 8, CLUTTER_H, "lcd")
     for i, at in enumerate(CLUTTER_AT):
         clutter_letter(p, 304, at + (7 - CELL_H) // 2, i, False)
     for i, (x, y, w, h) in enumerate(CLUTTER_LIT):
@@ -224,12 +227,16 @@ def balance(p):
 # --- the display's indicators --------------------------------------------------------------------------
 
 
+MONO_STEREO = {"STEREO": 0, "MONO": 31}  # each word's left in the sheet, lit in the top row, dim under it
+MONO_STEREO_TOP = 3  # the words' top in each row
+CLUTTER_H = 41  # the clutterbar inside the display's well, rows 21 to 61
+
+
 def monoster(p):
     p.rect(0, 0, 58, 24, "lcd")
     for y, lit in ((0, True), (12, False)):
-        ink = "ink" if lit else "ink-dim"
-        centred(p, "STEREO", 0, y + 3, 29, ink)
-        centred(p, "MONO", 29, y + 3, 27, ink)
+        for word, x in MONO_STEREO.items():
+            letters(p, word, x, y + MONO_STEREO_TOP, "ink" if lit else "ink-dim")
 
 
 def playpaus(p):

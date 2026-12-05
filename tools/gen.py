@@ -1,15 +1,22 @@
-"""Builds Purple Glow: the SVG sheets, the bar's and the library's pictures and skin.toml.
+"""Builds Purple Glow: its pictures and skin.toml.
 
     python3 -I -B tools/gen.py [skin folder]
 
 Every window is put together from the same parts (tools/parts.py): one
 panel and edge, one title strip with one set of title buttons, where only
-the window's name differs, one kind of button, well and thumb. text.svg and
-numbers.svg (in fonts/) are the skin's lettering and are drawn by hand; the rest is
-written here. Running it again gives the same files.
+the window's name differs, one kind of button, well and thumb. fonts/text.svg
+and fonts/numbers.svg are the skin's lettering and are drawn by hand; the rest
+is written here. Running it again gives the same files.
+
+The windows are drawn on sheets in the classic layout, which are not written
+into the skin: tools/classic14.py lays the windows out from areas of them and
+tools/cut.py cuts those areas into the skin's own files (main.svg,
+equalizer.svg, playlist.svg, title/, and each control once under controls/).
 """
 import os
+import shutil
 import sys
+import tempfile
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
@@ -19,22 +26,28 @@ import art_main  # noqa: E402
 import art_ml  # noqa: E402
 import art_pl  # noqa: E402
 import windows  # noqa: E402
+from cut import Cutter, classic_home  # noqa: E402
 from kit import Picture, colour_sets, sheet_file  # noqa: E402
+from parts import ROWS, letters  # noqa: E402
 
-# sheet: (width, height, drawing); text.svg and numbers.svg are the lettering, drawn by hand
+# sheet: (width, height, drawing), drawn to cut pieces from; text.svg and numbers.svg are the lettering, drawn by hand
 SHEETS = {
-    "main": (275, 116, art_main.main),
+    "main": (275, art_main.MAIN_H, art_main.main),
     "cbuttons": (136, 36, art_main.cbuttons),
     "titlebar": (344, 87, art_main.titlebar),
     "shufrep": (92, 85, art_main.shufrep),
-    "volume": (68, 433, art_main.volume),
-    "balance": (68, 433, art_main.balance),
     "monoster": (58, 24, art_main.monoster),
     "playpaus": (42, 9, art_main.playpaus),
     "posbar": (307, 10, art_main.posbar),
     "eqmain": (275, 315, art_eq.eqmain),
     "eq_ex": (275, 82, art_eq.eq_ex),
     "pledit": (280, 186, art_pl.pledit),
+}
+# Pictures of the skin's own that are cut too: (as skin.toml names it, width, height, drawing)
+OWN_SHEETS = {
+    "barcontrols": ("bar/controls.svg", *art_bar.PICTURES["controls"]),
+    "mltitle": ("ml/title.svg", art_pl.PLATE_W, 41, art_pl.ml_title),
+    "mlright": ("ml/title-right.svg", *art_ml.PICTURES["title-right"]),
 }
 LETTERING = ("text", "numbers")
 
@@ -45,7 +58,7 @@ META = """\
 name = "Purple Glow"
 author = "Popamp, after the Winamp skin Purple Glow v2"
 format_version = 1
-min_popamp = "1.0.0"
+min_popamp = "1.4.0"
 """
 
 PLAYLIST = {"normal": "ink", "current": "glow-light", "normal_bg": "#000000", "selected_bg": "glow-dim"}
@@ -55,32 +68,75 @@ VIS = ["#000000", "glow-deep", *["glow-light"] * 4, *["glow"] * 6, *["glow-mid"]
        "glow-light", "glow", "glow", "glow-mid", "glow-dim", "glow-light"]  # fmt: skip
 
 
+def title_letters(ink):
+    """The letters the player writes a plug-in window's name with, in the text sheet's cells on no ground."""
+    return lambda p: [letters(p, row, 0, 6 * r, ink) for r, row in enumerate(ROWS)]
+
+
+TITLE_LETTERS = {"letters": "ink", "letters-dull": "ink-dim"}
+
+
 def skin_toml():
-    lines = [META, *colour_sets(), "", "[sheets]"]
-    lines += [f'{name} = "{sheet_file(name)}"' for name in (*SHEETS, *LETTERING)]
+    lines = [META, *colour_sets(), "", "# The lettering of the small texts and the play time.", "[sheets]"]
+    lines += [f'{name} = "{sheet_file(name)}"' for name in LETTERING]
+    lines += ["", "# The letters of plug-in windows' names.", "[title]", 'letters = "title/letters.svg"',
+              'inactive_letters = "title/letters-dull.svg"']  # fmt: skip
     lines += ["", "[playlist]", *(f'{k} = "{c}"' for k, c in PLAYLIST.items())]
     lines += ["", "[vis]", "colors = ["]
     lines += ["    " + ", ".join(f'"{c}"' for c in VIS[i : i + 8]) + "," for i in range(0, 24, 8)]
-    lines += ["]", *windows.bar_window(), *windows.library_window()]
+    lines += ["]", *windows.windows()]
     return "\n".join(lines) + "\n"
 
 
 def draw(path, w, h, art):
     p = Picture(w, h)
     art(p)
+    os.makedirs(os.path.dirname(path), exist_ok=True)
     p.save(path)
 
 
+def home(sheet, area):
+    """The file a piece goes to; the bar's controls hold Main Menu and Close and the controls the main window
+    shares with the bar."""
+    x, y, w, h = area
+    if sheet == "barcontrols":
+        if x < 2 * art_bar.BOX and y < art_bar.VOLUME_TOP:
+            return "bar/buttons.svg"
+        if y < art_bar.VOLUME_TOP:
+            return "controls/toggles.svg"
+        return "controls/balance.svg" if x >= art_bar.BALANCE_X else "controls/volume.svg"
+    if sheet == "mltitle":
+        return "title/names.svg"
+    if sheet == "mlright":
+        return "title/buttons.svg"
+    return classic_home(sheet, area)
+
+
 def build(out):
-    for name, (w, h, art) in SHEETS.items():
-        draw(os.path.join(out, sheet_file(name)), w, h, art)
+    with tempfile.TemporaryDirectory() as tmp:
+        sheets = {}
+        for name, (w, h, art) in SHEETS.items():
+            draw(os.path.join(tmp, f"{name}.svg"), w, h, art)
+            sheets[sheet_file(name)] = (name, os.path.join(tmp, f"{name}.svg"))
+        for name, (path, w, h, art) in OWN_SHEETS.items():
+            draw(os.path.join(tmp, f"{name}.svg"), w, h, art)
+            sheets[path] = (name, os.path.join(tmp, f"{name}.svg"))
+        for old in ("main", "eq", "pl", "title", "controls", "bar", "ml"):  # the files of an earlier build, sheets among them
+            shutil.rmtree(os.path.join(out, old), ignore_errors=True)
+        for name in ("main.svg", "equalizer.svg", "playlist.svg"):
+            if os.path.exists(os.path.join(out, name)):
+                os.remove(os.path.join(out, name))
+        text = Cutter(sheets, home).cut(skin_toml(), out)
     for name, (w, h, art) in art_bar.PICTURES.items():
-        draw(os.path.join(out, "bar", f"{name}.svg"), w, h, art)
-    draw(os.path.join(out, "ml", "title.svg"), art_pl.PLATE_W, 41, art_pl.ml_title)
+        if name != "controls":
+            draw(os.path.join(out, "bar", f"{name}.svg"), w, h, art)
     for name, (w, h, art) in art_ml.PICTURES.items():
-        draw(os.path.join(out, "ml", f"{name}.svg"), w, h, art)
+        if name != "title-right":
+            draw(os.path.join(out, "ml", f"{name}.svg"), w, h, art)
+    for name, ink in TITLE_LETTERS.items():
+        draw(os.path.join(out, "title", f"{name}.svg"), 155, 12, title_letters(ink))
     with open(os.path.join(out, "skin.toml"), "w", encoding="utf-8") as f:
-        f.write(skin_toml())
+        f.write(text)
 
 
 if __name__ == "__main__":
